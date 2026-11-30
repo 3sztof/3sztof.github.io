@@ -31,6 +31,18 @@ This repository contains my personal website built with [Hugo](https://gohugo.io
 - `themes/blowfish/` - The Blowfish theme (git submodule)
 - `public/` - Built site (generated when running `hugo`)
 
+## Writing a post or TIL
+
+Start with the [editorial notes](docs/editorial-notes.md). To find related writing, use [QMD](https://github.com/tobi/qmd) from the repository root:
+
+```sh
+npm install -g @tobilu/qmd  # one-time install; requires Node.js 22+
+qmd update                  # first use and after changing articles or notes
+qmd search "Pulumi" -c posts
+```
+
+The shared collection definitions are in `.qmd/index.yml`. Omit `-c posts` to search TILs and editorial notes too. Keyword search needs no embeddings. The generated index stays local; Hugo does not need QMD. Without it, try `rg -in 'pulumi' content/posts content/til docs`.
+
 ## Deployment
 
 This site deploys automatically to GitHub Pages when changes are pushed to the main branch. The GitHub Actions workflow:
