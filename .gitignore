@@ -30,5 +30,6 @@ static/thumbs-preview/
 .playwright-cli/
 
 # QMD rebuilds the search index locally; only its collection config is shared.
+/node_modules/
 /.qmd/*
 !/.qmd/index.yml

@@ -1,0 +1,13 @@
+{
+  "name": "3sztof-blog",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "qmd": "qmd"
+  },
+  "devDependencies": {
+    "@tobilu/qmd": "2.9.0"
+  }
+}

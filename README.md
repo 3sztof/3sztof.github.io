@@ -33,12 +33,11 @@ This repository contains my personal website built with [Hugo](https://gohugo.io
 
 ## Writing a post or TIL
 
-Start with the [editorial notes](docs/editorial-notes.md). To find related writing, use [QMD](https://github.com/tobi/qmd) from the repository root:
+Start with the [editorial notes](docs/editorial-notes.md). The devcontainer installs [QMD](https://github.com/tobi/qmd) and indexes the writing on creation. Outside the container, use Node.js 22+ and run `npm ci --include=dev` from the repository root to install the locked version. In either environment:
 
 ```sh
-npm install -g @tobilu/qmd  # one-time install; requires Node.js 22+
-qmd update                  # first use and after changing articles or notes
-qmd search "Pulumi" -c posts
+npm run qmd -- update                   # first use and after editing content
+npm run qmd -- search "Pulumi" -c posts
 ```
 
 The shared collection definitions are in `.qmd/index.yml`. Omit `-c posts` to search TILs and editorial notes too. Keyword search needs no embeddings. The generated index stays local; Hugo does not need QMD. Without it, try `rg -in 'pulumi' content/posts content/til docs`.

@@ -40,6 +40,11 @@ fi
 
 git config --global --add safe.directory "${containerWorkspaceFolder:-/workspace}" 2>/dev/null || true
 
+echo "--- QMD editorial search ---"
+cd "$SCRIPT_DIR/.."
+npm ci --include=dev
+npm run qmd -- update
+
 cat <<'EOF'
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
