@@ -1,5 +1,6 @@
 ---
 title: "You can host OpenClaw on AWS Bedrock AgentCore"
+thumbnailCredit: "[Bot](https://lucide.dev/icons/bot)"
 date: 2026-03-31
 description: "AWS published a sample showing how to run the OpenClaw agentic coding tool on Bedrock AgentCore Runtime - per-user serverless containers with persistent workspace."
 tags: ["aws", "bedrock", "agentcore", "openclaw", "ai", "devops"]

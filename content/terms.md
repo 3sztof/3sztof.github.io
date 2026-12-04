@@ -9,6 +9,12 @@ description: "Terms of use for this website, including an explicit prohibition o
 
 Unless otherwise noted, all original content on this site is published under a [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/) license. You are free to share and adapt the material for non-commercial purposes, provided you give appropriate credit and link back to this site.
 
+## Image credits
+
+These thumbnails use icons by [Lucide Icons and Contributors](https://lucide.dev/). The [Lucide and Feather license notices](/licenses/lucide.txt) apply instead of the site’s Creative Commons license. Refresh Cw and Terminal are derived from Feather by Cole Bemis.
+
+{{< thumbnail-credits >}}
+
 ## AI Training Prohibition
 
 **Automated scraping, crawling, or any use of this site's content for the purpose of training, fine-tuning, or building generative AI or machine learning models is explicitly prohibited without prior written permission.**
@@ -33,4 +39,4 @@ This site is provided as-is. Content may contain errors or become outdated. Noth
 
 For permissions beyond the scope of the CC BY-NC 4.0 license, or to report a violation of these terms, please reach out via the contact details on the [About Me](/about/author/) page.
 
-*Last updated: March 2026*
+*Last updated: November 2026*

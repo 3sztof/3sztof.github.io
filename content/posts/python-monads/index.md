@@ -1,5 +1,6 @@
 ---
 title: "Monads in Python: What We Actually Learned"
+thumbnailCredit: "[Square Function](https://lucide.dev/icons/square-function)"
 date: 2026-03-10
 description: "Mateusz and I avoided monads for years. Then we decided to learn them properly - and give a conference talk about it. Here's what the journey looked like."
 tags: ["python", "monads", "functional-programming", "returns", "software-design"]

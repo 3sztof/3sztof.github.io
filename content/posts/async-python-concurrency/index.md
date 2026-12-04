@@ -1,5 +1,6 @@
 ---
 title: "Async Python: Concurrency Without The Headaches"
+thumbnailCredit: "[Refresh Cw](https://lucide.dev/icons/refresh-cw) (Feather)"
 date: 2025-07-17
 lastmod: 2026-02-13
 description: "A summary of key resources for mastering asynchronous programming in Python"

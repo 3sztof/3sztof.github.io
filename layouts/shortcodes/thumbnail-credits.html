@@ -1,0 +1,8 @@
+<dl>
+  {{ range $page := site.RegularPages.ByTitle }}
+    {{ with .Params.thumbnailCredit }}
+      <dt><a href="{{ $page.RelPermalink }}">{{ $page.LinkTitle }}</a></dt>
+      <dd>{{ $page.RenderString . }}</dd>
+    {{ end }}
+  {{ end }}
+</dl>

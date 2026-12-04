@@ -1,5 +1,6 @@
 ---
 title: "cmux might retire my overengineered Ghostty + Zellij setup"
+thumbnailCredit: "[Terminal](https://lucide.dev/icons/terminal) (Feather)"
 date: 2026-10-13
 description: "A native macOS terminal built on libghostty with vertical tabs, notification rings for AI agents, and - the part that sold me - session restore that resumes shells and agent sessions after a reboot, which is what I always wanted Zellij to do."
 tags: ["cmux", "ghostty", "zellij", "terminal", "macos", "ai", "agents", "tools", "productivity"]
