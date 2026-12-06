@@ -103,6 +103,8 @@ The bits I'd most like to improve:
 
 If you have a meaningfully different setup - or a simpler one that covers the same ground - I'd genuinely like to see it. [My GitHub](https://github.com/3sztof) or [LinkedIn](https://www.linkedin.com/in/3sztof/) both work.
 
+## Resources
+
 - [Ghostty documentation](https://ghostty.org/docs)
 - [Karabiner-Elements documentation](https://karabiner-elements.pqrs.org/docs/)
 - [Karabiner "PC-Style Shortcuts" (official gallery)](https://ke-complex-modifications.pqrs.org/#pc_shortcuts) - the public ruleset my Ctrl→Cmd and Home/End remaps are based on

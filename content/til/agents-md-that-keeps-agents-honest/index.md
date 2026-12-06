@@ -175,5 +175,7 @@ Mostly, yes - with the honest caveat that no prompt makes an agent perfectly obe
 
 It's the single highest-leverage piece of configuration I have. If you're doing serious agentic development and you don't have something like it, that's the first thing I'd fix.
 
+## Resources
+
 - [Andrej Karpathy's AI-coding rant](https://x.com/karpathy/status/2015883857489522876) - the original observations this is built on
 - [The spec is the bottleneck, not the AI](/posts/openspec-agentic-dev/) - how this pairs with spec-driven development on a real project

@@ -59,6 +59,8 @@ I have not fully switched yet - this is a "trying it, and it has real potential"
 
 If that happens, I will write the follow-up admitting the Ghostty + Karabiner + Zellij saga was a detour. For now: thanks again to Sebastien - this is a genuinely clever take on what a terminal should be in the agent era.
 
+## Resources
+
 - [cmux.com](https://cmux.com/)
 - [cmux session restore (the feature that sold me)](https://cmux.com/blog/session-restore)
 - [manaflow-ai/cmux on GitHub](https://github.com/manaflow-ai/cmux)

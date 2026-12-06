@@ -78,6 +78,8 @@ These days a new machine isn't comfortable until the coding agent is on it too, 
 
 One note on the [bootstrap script](https://gist.github.com/3sztof/0d3f5c30510fcb8be23273bbbe1413ba): it still installs `tmux`, but I've since moved to [Zellij](/til/zellij/) (and I'm [eyeing cmux](/til/cmux/)), so treat that line as legacy. Everything else I'd install again today without thinking.
 
+## Resources
+
 - [My shell setup bootstrap script](https://gist.github.com/3sztof/0d3f5c30510fcb8be23273bbbe1413ba) - installs most of these in one go (ripgrep and fd come from your package manager)
 - [zoxide](https://github.com/ajeetdsouza/zoxide) · [ripgrep](https://github.com/BurntSushi/ripgrep) · [fd](https://github.com/sharkdp/fd) · [bat](https://github.com/sharkdp/bat) · [fzf](https://github.com/junegunn/fzf) · [starship](https://starship.rs/) · [yazi](https://github.com/sxyazi/yazi) · [tealdeer](https://github.com/tealdeer-rs/tealdeer)
 - [Atuin](/til/atuin/) - the shell-history piece, written up on its own
