@@ -2,7 +2,7 @@
 title: "uv makes Python monorepos actually pleasant"
 date: 2026-07-03
 description: "uv's workspace support turns a tangle of Poetry environments and per-Lambda pip installs into a single lockfile and a one-command install. Here's what the setup looks like in practice."
-tags: ["python", "uv", "monorepo", "packaging", "tooling"]
+tags: ["python", "uv", "monorepo", "packaging", "tools"]
 categories: ["TIL"]
 draft: false
 ---

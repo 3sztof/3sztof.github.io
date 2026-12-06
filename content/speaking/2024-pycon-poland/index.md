@@ -2,7 +2,7 @@
 title: "Speaker: PyCon Poland 2024"
 date: 2024-05-29
 description: "Presenting on Lambda Powertools and Pydantic at PyCon Poland 2024"
-tags: ["Python", "AWS", "Serverless", "Lambda Powertools", "Pydantic"]
+tags: ["python", "aws", "serverless", "lambda", "lambda-powertools", "pydantic", "pycon", "conference"]
 ---
 
 ## Presentation

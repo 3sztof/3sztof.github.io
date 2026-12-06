@@ -2,7 +2,7 @@
 title: "Speaker: Warsaw IT Days 2025"
 date: 2025-04-05
 description: "Speaking about asynchronous programming in Python at Poland's largest IT and Data Science community event, gathering over 10,000 participants."
-tags: ["Python", "Async", "Programming", "Conference", "Warsaw", "IT Days"]
+tags: ["python", "async", "programming", "conference", "warsaw", "warsaw-it-days"]
 ---
 
 ## Presentation

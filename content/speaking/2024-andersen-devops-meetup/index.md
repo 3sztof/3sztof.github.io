@@ -2,7 +2,7 @@
 title: "Speaker: Andersen DevOps Meetup 2024"
 date: 2024-03-21
 description: "Co-presenting 'Scaling on AWS for Your First 10 Million Users' at Andersen Lab's DevOps community meetup in Warsaw"
-tags: ["AWS", "DevOps", "Scaling", "Cloud", "Infrastructure"]
+tags: ["aws", "devops", "scaling", "cloud", "infrastructure"]
 ---
 
 ## Presentation

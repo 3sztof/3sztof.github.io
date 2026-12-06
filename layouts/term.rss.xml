@@ -1,0 +1,6 @@
+{{- $feed := partial "blowfish-feed.xml" . -}}
+{{- range .Aliases -}}
+  {{- $path := path.Join (strings.TrimPrefix "/" .) "index.xml" -}}
+  {{- (resources.FromString $path (string $feed)).Publish -}}
+{{- end -}}
+{{- $feed | safeHTML -}}

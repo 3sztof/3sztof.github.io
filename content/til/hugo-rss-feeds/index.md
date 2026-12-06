@@ -2,7 +2,7 @@
 title: "Hugo generates RSS feeds automatically"
 date: 2026-03-09
 description: "Hugo generates RSS 2.0 feeds for every section out of the box - no plugin needed"
-tags: ["hugo", "rss", "static-sites"]
+tags: ["hugo", "rss", "static-site"]
 categories: ["TIL"]
 ---
 

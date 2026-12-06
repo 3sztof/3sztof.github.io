@@ -1,3 +1,11 @@
 [hugoVersion]
   extended = true
   min = "0.112.0"
+
+# Reuse the theme's RSS renderer for both canonical and retired tag feed URLs.
+[[mounts]]
+  source = "layouts"
+  target = "layouts"
+[[mounts]]
+  source = "themes/blowfish/layouts/_default/rss.xml"
+  target = "layouts/partials/blowfish-feed.xml"

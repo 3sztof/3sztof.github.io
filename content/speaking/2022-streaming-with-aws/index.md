@@ -2,7 +2,7 @@
 title: "Twitch Stream Speaker: 'Czwartkowy Cloud-Tech z AWS Polska' [PL]"
 date: 2022-03-03
 description: "Czwartkowy CloudTech AWS stream on Twitch & YouTube - public speaking engagement"
-tags: ["AWS", "Cloud", "Infrastructure", "DevOps", "IaC", "CDK"]
+tags: ["aws", "cloud", "infrastructure", "devops", "iac", "cdk"]
 ---
 
 ## Presentation

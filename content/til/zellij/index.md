@@ -2,7 +2,7 @@
 title: "Zellij replaced tmux for me and I didn't look back"
 date: 2026-06-24
 description: "A terminal multiplexer that auto-saves sessions, survives reboots, and doesn't require a PhD to configure - Zellij quietly became the most load-bearing part of my daily terminal workflow."
-tags: ["shell", "cli", "tools", "productivity", "zellij"]
+tags: ["shell", "cli", "terminal", "tools", "productivity", "zellij"]
 categories: ["TIL"]
 draft: false
 ---

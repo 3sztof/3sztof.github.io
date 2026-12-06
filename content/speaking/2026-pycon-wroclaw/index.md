@@ -3,7 +3,7 @@ title: "Speaker and Program Committee Member: PyCon Wrocław 2026"
 date: 2026-11-18
 draft: false
 description: "Co-presenting 'Would you accept this PEP?' - an interactive talk on Python language design - at PyCon Wrocław 2026, while also serving on the Program Committee."
-tags: ["Python", "PEP", "Language Design", "Public Speaking", "Conference", "PyCon", "Wrocław"]
+tags: ["python", "pep", "language-design", "public-speaking", "conference", "pycon", "wrocław"]
 ---
 
 ## Presentation

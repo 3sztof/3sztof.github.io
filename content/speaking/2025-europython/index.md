@@ -2,7 +2,7 @@
 title: "Speaker: EuroPython 2025"
 date: 2025-07-17
 description: "Presented 'Async Python: Concurrency Without the Headaches' at Europe's largest Python conference in Prague."
-tags: ["Python", "Async", "Programming", "Conference", "EuroPython", "Prague"]
+tags: ["python", "async", "programming", "conference", "europython", "prague"]
 ---
 
 ## Presentation

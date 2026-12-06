@@ -2,7 +2,7 @@
 title: "Speaker: Python Summit 2024"
 date: 2024-12-05
 description: "Presented 'Building Python CLIs in 2024 Does Not Have to Be Painful' at Python Summit 2024, reaching ~600 online participants via VoD."
-tags: ["Python", "CLI", "Typer", "uv", "Tools", "Conference", "Python Summit"]
+tags: ["python", "cli", "typer", "uv", "tools", "conference", "python-summit"]
 ---
 
 ## Presentation

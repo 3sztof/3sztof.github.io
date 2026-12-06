@@ -3,7 +3,7 @@ title: "Supercharging Opencode with AWS Bedrock and Oh-My-Openagent"
 date: 2026-02-13
 lastmod: 2026-11-18
 description: "A practical guide to configuring Opencode CLI with AWS Bedrock models, oh-my-openagent for multi-agent orchestration, plugins, and skills for faster agentic development"
-tags: ["opencode", "aws-bedrock", "claude", "ai", "agentic-development", "oh-my-openagent", "mcp", "productivity"]
+tags: ["opencode", "aws", "bedrock", "claude", "ai", "agentic-development", "oh-my-openagent", "mcp", "productivity"]
 categories: ["Tools", "AI", "Development"]
 ---
 

@@ -6,6 +6,8 @@ A TIL can stop as soon as the reader can use the discovery. The [Hugo RSS note](
 
 ## Practices worth borrowing
 
+Choose tags by the archive a reader would want next. Use lowercase kebab-case and reuse existing terms (`bedrock`, `tools`, `static-site`). A model (`claude`) and a tool (`claude-code`) can both earn a tag. See the [tag audit](tag-audit.md) for examples.
+
 - **Start at the decision.** The [Pulumi comparison](../content/posts/pulumi-vs-cdk-python/index.md) opens with an experienced CDK user choosing a tool for a particular project. By the end you know both why Pulumi fit and when the author would still choose CDK. Give the reader the constraint that could change your recommendation.
 - **Show the artifact that explains the result.** The [uv workspace TIL](../content/til/uv-python-monorepo/index.md) follows the dependency drift problem with the actual shape of the workspace declaration. Pick the config, command, or output that lets the reader see the change for themselves.
 - **Keep experience and inference distinct.** The TRMNL post reports rendering timeouts on a Pi 3B; it describes a Pi 4 as a possibility. When drafting in the author's voice, use supplied observations for first-person claims. If the result is missing, ask for it rather than turning a plausible outcome into an anecdote.

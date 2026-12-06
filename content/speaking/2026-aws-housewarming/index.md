@@ -3,7 +3,7 @@ title: "Workshop Co-host: AWS HouseWarming Warsaw 2026"
 date: 2026-05-05
 draft: false
 description: "Co-hosting a hands-on workshop at AWS HouseWarming Warsaw, the community workshop day before AWS Summit Warsaw 2026."
-tags: ["AWS", "Workshop", "AWS HouseWarming", "AWS Summit", "Community", "Warsaw"]
+tags: ["aws", "workshop", "aws-housewarming", "aws-summit", "community", "warsaw"]
 ---
 
 ## Workshop

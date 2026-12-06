@@ -2,7 +2,7 @@
 title: "Speaker: PyCon Wroclaw 2025"
 date: 2025-11-15
 description: "Co-presenting 'Async Python: Concurrency Without the Headaches' at PyCon Wroclaw 2025"
-tags: ["Python", "Async", "Asyncio", "Concurrency", "Conference", "PyCon"]
+tags: ["python", "async", "asyncio", "concurrency", "conference", "pycon"]
 ---
 
 ## Presentation

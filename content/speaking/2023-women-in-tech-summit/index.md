@@ -2,7 +2,7 @@
 title: "Workshop Organizer: Women in Tech Summit 2023"
 date: 2023-06-14
 description: "Women in Tech Summit 2023 - public speaking / workshop engagement"
-tags: ["AWS", "Cloud", "Women-in-Tech", "Workshop", "Programming", "Python"]
+tags: ["aws", "cloud", "women-in-tech", "workshop", "programming", "python"]
 ---
 
 ## Workshop

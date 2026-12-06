@@ -2,7 +2,7 @@
 title: "Speaker: CodeEurope 2022"
 date: 2022-06-09
 description: "CodeEurope 2022 public speaking engagement"
-tags: ["AWS", "Cloud", "Security", "SecOps", "DevOps", "Auto-Remediation"]
+tags: ["aws", "cloud", "security", "secops", "devops", "auto-remediation"]
 ---
 
 ## Presentation

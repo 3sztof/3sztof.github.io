@@ -3,7 +3,7 @@ title: "Ghostty + Karabiner + Zellij: making three opinionated tools share a key
 thumbnailCredit: "[Keyboard](https://lucide.dev/icons/keyboard) (middle symbol only)"
 date: 2026-07-14
 description: "Getting Ghostty, Karabiner-Elements, and Zellij to coexist without stepping on each other's keybindings took more work than expected. Here's my config and why it is the way it is - share yours."
-tags: ["ghostty", "karabiner", "zellij", "shell", "cli", "tools", "keyboard", "macos"]
+tags: ["ghostty", "karabiner", "zellij", "terminal", "shell", "cli", "tools", "keyboard", "macos"]
 categories: ["TIL"]
 draft: false
 ---

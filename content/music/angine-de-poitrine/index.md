@@ -2,7 +2,7 @@
 title: "Angine de Poitrine"
 date: 2026-03-31
 description: "A polka-dot masked duo from Saguenay playing microtonal math rock with a Boss looper - and the KEXP session that made the internet lose its mind."
-tags: ["Music", "Rock", "Microtonal", "Math Rock", "Guitar", "Live Music", "KEXP", "Gear"]
+tags: ["music", "rock", "microtonal", "math-rock", "guitar", "live-music", "kexp", "gear"]
 draft: false
 ---
 

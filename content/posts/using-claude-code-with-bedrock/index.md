@@ -4,7 +4,7 @@ date: 2025-02-26
 lastmod: 2026-02-13
 draft: false
 description: "A guide to setting up and using Claude Code CLI with Amazon Bedrock backend"
-tags: ["claude", "anthropic", "bedrock", "aws", "cli", "generative-ai", "programming"]
+tags: ["claude-code", "claude", "anthropic", "bedrock", "aws", "cli", "ai", "generative-ai", "programming"]
 ---
 
 > **⚠️ Model IDs change frequently**: The model IDs and configuration in this guide reflect the state at the time of writing. Anthropic regularly releases new Claude versions on Bedrock. Always check the [AWS Bedrock supported models documentation](https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html) and [Bedrock model IDs reference](https://docs.aws.amazon.com/bedrock/latest/userguide/model-ids.html) for the most current model identifiers and regional availability.
