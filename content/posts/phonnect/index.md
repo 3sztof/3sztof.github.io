@@ -5,6 +5,7 @@ description: "The Spark app only runs on phones, and Windows Subsystem for Andro
 tags: ["phonnect", "android", "scrcpy", "adb", "python", "side-project", "guitar"]
 categories: ["Posts"]
 draft: false
+thumbnailCredit: "[Monitor Smartphone](https://lucide.dev/icons/monitor-smartphone), the basis for [Phonnect’s app icon](https://github.com/3sztof/phonnect/blob/main/src/phonnect/icons.py)"
 ---
 
 I practise guitar through a [Positive Grid Spark](https://www.positivegrid.com/) amp. The amp is great, but a lot of the fun lives in the **Spark app**: tones, presets, and backing tracks that the phone streams to the amp over Bluetooth. The app is **mobile only**. There's no Windows or macOS version. So when I practise at my desk, with a big monitor, a keyboard and a mouse in front of me, I'm still poking at a phone propped against the amp.

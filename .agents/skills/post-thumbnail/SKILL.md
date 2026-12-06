@@ -14,7 +14,7 @@ Every post folder (`content/posts/<slug>/`, `content/til/<slug>/`) gets a `featu
 - The logo must be whole: no clipping, no stretching.
 - Keep everything inside the central 945x630 area (x 128-1072). Post cards crop thumbnails to 3:2 (Blowfish `thumbnailAspectRatio`, default 1.5), while link previews show the full 1200x630.
 - Don't crop or resize existing photo, banner or slide thumbnails to 1200x630. The cards crop them again, so they lose twice as much. Leave them as they are unless the user asks.
-- Record the image source in the post's footer or caption when its licence requires attribution.
+- Set `thumbnailCredit` in article front matter when attribution is required (e.g. `thumbnailCredit: "[Handshake](https://lucide.dev/icons/handshake)"`). It appears under **Image credits** on the Terms page, linked from the site footer. Credit only the Lucide component of a composite. Check the [upstream license](https://lucide.dev/license) for Feather-derived icons such as `terminal` and `refresh-cw` and credit Feather when applicable.
 
 ## 1. Pick the subject
 
