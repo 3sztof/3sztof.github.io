@@ -2,7 +2,7 @@
 title: "Building Agent Deck: whose turn is it, mine or the agent’s?"
 date: 2026-12-04
 description: "I built a desk display for coding agents with an AI pair. The hard parts were drawing rain on a Pico and knowing when an agent was actually done."
-tags: ["agents", "cmux", "hardware", "raspberry-pi", "python", "diy"]
+tags: ["agents", "ai", "agentic-development", "herdr", "cmux", "opencode", "hardware", "raspberry-pi", "micropython", "python", "diy"]
 categories: ["Posts"]
 ---
 
