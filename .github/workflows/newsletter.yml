@@ -1,0 +1,45 @@
+name: Newsletter
+
+# After each successful deploy, ask the blog-api Worker to email subscribers about
+# posts that are new in the RSS feed. The Worker keeps track of what was sent, so
+# re-runs are safe. Run manually with dry_run to preview what would be sent.
+on:
+  workflow_run:
+    workflows: ["GitHub Pages"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only report what would be sent"
+        type: boolean
+        default: true
+      url:
+        description: "Optional: announce this post URL even if older than 14 days"
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  announce:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      # GitHub Pages serves the new build a little after the deploy job finishes.
+      - name: Wait for the new feed to be live
+        if: github.event_name == 'workflow_run'
+        run: sleep 90
+
+      - name: Trigger the Worker
+        env:
+          NEWSLETTER_SECRET: ${{ secrets.NEWSLETTER_SECRET }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || false }}
+          POST_URL: ${{ inputs.url }}
+        run: |
+          body=$(jq -nc --argjson dry "$DRY_RUN" --arg url "$POST_URL" \
+            '{dryRun: $dry} + (if $url == "" then {} else {url: $url} end)')
+          curl --fail-with-body -sS -X POST https://api.3sztof.dev/newsletter/run \
+            -H "Authorization: Bearer $NEWSLETTER_SECRET" \
+            -H "Content-Type: application/json" \
+            -d "$body"
