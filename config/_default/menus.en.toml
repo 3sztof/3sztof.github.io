@@ -54,3 +54,8 @@ pageRef = "terms"
 identifier = "terms"
 weight = 3
 
+[[footer]]
+name = "Privacy"
+pageRef = "privacy"
+identifier = "privacy"
+weight = 4
