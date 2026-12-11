@@ -5,6 +5,7 @@ description: "A Seeed Studio XIAO ESP32 kit, a 3D printed case on the fridge, La
 tags: ["trmnl", "e-ink", "diy", "hardware", "esp32", "larapaper", "raspberry-pi"]
 categories: ["Posts"]
 draft: false
+featured: true
 ---
 
 [TRMNL](https://trmnl.com/) is a small e-ink display designed as a personal dashboard - weather, calendar, tasks, whatever you want to surface at a glance. The DIY version is a kit based on the [Seeed Studio XIAO ESP32](https://www.seeedstudio.com/XIAO-ESP32C3-p-5431.html) with open-source firmware, and a choice of self-hosted backends. The official device is $139. The DIY path is cheaper and considerably more educational - and more frustrating, in roughly equal measure.

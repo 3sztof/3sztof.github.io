@@ -154,6 +154,7 @@
   </div>
 </article>
 <section>
+  {{ partial "home/featured.html" . }}
   {{ partial "recent-articles/main.html" . }}
 </section>
 {{ if .Site.Params.homepage.layoutBackgroundBlur | default false }}
