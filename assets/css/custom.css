@@ -26,3 +26,24 @@ html.dark body {
 :is(.article-content p, .article-content li) a:hover {
   text-decoration-color: currentColor;
 }
+
+/* Newsletter spam-check dialog, shown only when Turnstile needs a click */
+#subscribe-check {
+  margin: auto;
+  max-width: calc(100vw - 2rem);
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  border: 1px solid rgb(var(--color-neutral-300));
+  background: rgb(var(--color-neutral));
+  color: rgb(var(--color-neutral-900));
+}
+
+html.dark #subscribe-check {
+  border-color: rgb(var(--color-neutral-600));
+  background: rgb(var(--color-neutral-800));
+  color: rgb(var(--color-neutral-100));
+}
+
+#subscribe-check::backdrop {
+  background: rgba(0, 0, 0, 0.5);
+}
