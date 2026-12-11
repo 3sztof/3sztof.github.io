@@ -5,7 +5,6 @@ description: "After years of CDK, I migrated a full serverless project to Pulumi
 tags: ["pulumi", "cdk", "iac", "aws", "python", "infrastructure"]
 categories: ["Posts"]
 draft: false
-featured: true
 ---
 
 I've used AWS CDK since the early days - TypeScript CDK for production workloads, Python CDK for smaller projects. When I started a new serverless project from scratch - [Collide](/posts/virtual-coffee-the-story/), the team-matching app whose build I keep writing about here - I decided to use Pulumi Python instead. Not because CDK was failing me, but because I wanted to form a real opinion based on direct comparison rather than secondhand takes. This is what I found.

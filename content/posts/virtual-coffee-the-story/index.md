@@ -5,6 +5,7 @@ description: "A physics lab had a clever little tool for introducing strangers o
 tags: ["serverless", "aws", "python", "react", "side-project", "building-in-public", "community"]
 categories: ["Development"]
 draft: false
+featured: true
 ---
 
 I am not a natural at meeting people.

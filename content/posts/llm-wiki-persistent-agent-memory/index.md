@@ -5,7 +5,6 @@ description: "Instead of re-explaining your project to the AI on every session, 
 tags: ["ai", "tools", "productivity", "opencode", "pi", "obsidian", "knowledge-management", "agentic-development"]
 categories: ["Posts"]
 draft: false
-featured: true
 ---
 
 One of the more persistent frustrations with AI-assisted coding is the blank slate problem. Every new session starts from zero. You re-explain the project structure, the conventions, the decisions made three months ago and why, the names of the services, the reason the auth layer works the way it does. It's tedious, it burns context window space, and the explanations are never as good as they would be if you'd written them down properly.

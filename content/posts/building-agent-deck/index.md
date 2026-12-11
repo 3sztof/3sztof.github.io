@@ -4,6 +4,7 @@ date: 2026-12-04
 description: "I built a desk display for coding agents with an AI pair. The hard parts were drawing rain on a Pico and knowing when an agent was actually done."
 tags: ["agents", "ai", "agentic-development", "herdr", "cmux", "opencode", "hardware", "raspberry-pi", "micropython", "python", "diy", "3d-printing", "openscad"]
 categories: ["Posts"]
+featured: true
 ---
 
 Suppose I have five coding agents running. I spend ten minutes reviewing a diff, come back to the terminals, and discover that one agent has spent those same ten minutes waiting for permission. I'd have liked to know that before I read the diff. That's what the amber light on [Agent Deck](https://github.com/3sztof/agent-deck-pico) is for.
