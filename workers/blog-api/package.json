@@ -1,0 +1,11 @@
+{
+  "name": "blog-api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "preview": "node scripts/preview.mjs",
+    "migrate": "wrangler d1 migrations apply blog-api --remote"
+  }
+}

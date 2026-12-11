@@ -1,0 +1,4 @@
+.wrangler/
+.dev.vars
+preview/
+node_modules/
