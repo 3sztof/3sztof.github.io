@@ -40,7 +40,7 @@ npm run qmd -- update                   # first use and after editing content
 npm run qmd -- search "Pulumi" -c posts
 ```
 
-The shared collection definitions are in `.qmd/index.yml`. Omit `-c posts` to search TILs and editorial notes too. Keyword search needs no embeddings. The generated index stays local; Hugo does not need QMD. Without it, try `rg -in 'pulumi' content/posts content/til docs`.
+The shared collection definitions are in `.qmd/index.yml`. Omit `-c posts` to search TILs, editorial notes and the [operations notes](docs/operations.md) (`-c ops`) too. Keyword search needs no embeddings. The generated index stays local; Hugo does not need QMD. Without it, try `rg -in 'pulumi' content/posts content/til docs`.
 
 ## Deployment
 
