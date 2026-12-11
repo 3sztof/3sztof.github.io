@@ -95,14 +95,14 @@ groupByYear = true
 cardView = true
 cardViewScreenWidth = false
 
-[firebase]
-apiKey = "AIzaSyC1Y4jJzt8_NTyRYWesmTHxmBCjG4ITams"
-authDomain = "github-io-personal-page.firebaseapp.com"
-projectId = "github-io-personal-page"
-storageBucket = "github-io-personal-page.firebasestorage.app"
-messagingSenderId = "941309870811"
-appId = "1:941309870811:web:abf616c88f2efe0158c2fe"
-measurementId = "G-811WVKSKN1"
+# View/like counters and newsletter signup (Cloudflare Worker in workers/blog-api).
+[blogApi]
+url = "https://api.3sztof.dev"
+turnstileSitekey = "0x4AAAAAAGqmQmcygeC2AaM-"
+
+# Cloudflare Web Analytics (cookieless). Token is public by design.
+[cloudflareAnalytics]
+token = "3a63396387e042c7b0658f1199fb9b08"
 
 [fathomAnalytics]
 

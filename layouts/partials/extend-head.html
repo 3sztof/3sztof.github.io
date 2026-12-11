@@ -14,3 +14,8 @@
 
 <!-- follow.it feed claim (temporary: needed to export subscribers and remove the feed) -->
 <meta name="follow.it-verification-code" content="RuqwKwAJlrCvZv7QsfRc"/>
+
+<!-- Cloudflare Web Analytics: cookieless, no personal data -->
+{{ if and hugo.IsProduction .Params.cloudflareAnalytics.token }}
+<script defer type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ .Params.cloudflareAnalytics.token }}"}'></script>
+{{ end }}

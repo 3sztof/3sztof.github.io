@@ -6,7 +6,6 @@ summaryLength = 0
 buildDrafts = false
 buildFuture = false
 enableEmoji = true
-googleAnalytics = "G-811WVKSKN1"
 
 [pagination]
 pagerSize = 100

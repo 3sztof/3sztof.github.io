@@ -1,0 +1,23 @@
+{{- /* View/like counters (blog-api Worker). Ids mirror the theme's Firebase ids so existing counts carry over. */ -}}
+{{- with site.Params.blogApi.url -}}
+{{- $api := . -}}
+{{- $ids := dict -}}
+{{- if in (slice "page" "section") $.Kind -}}
+  {{- with $.File -}}
+    {{- $path := .Path -}}
+    {{- range $.AllTranslations -}}{{- $path = replace $path (print "." .Lang ".md") ".md" -}}{{- end -}}
+    {{- $ids = dict "views" (printf "views_%s" $path) "likes" (printf "likes_%s" $path) -}}
+  {{- end -}}
+{{- else if eq $.Kind "term" -}}
+  {{- $ids = dict "views" (printf "views_term_%s" $.Data.Term) "likes" (printf "likes_term_%s" $.Data.Term) -}}
+{{- else if eq $.Kind "taxonomy" -}}
+  {{- $ids = dict "views" (printf "views_taxonomy_%s" $.Data.Plural) "likes" (printf "likes_taxonomy_%s" $.Data.Plural) -}}
+{{- else if eq $.Kind "home" -}}
+  {{- $ids = dict "views" "views_home" "likes" "likes_home" -}}
+{{- end -}}
+{{- with $ids -}}
+<meta id="counters-config" data-api="{{ $api }}" data-views="{{ .views }}" data-likes="{{ .likes }}">
+{{- $js := resources.Get "js/counters.js" | resources.Minify | resources.Fingerprint "sha512" }}
+<script defer src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>
+{{- end -}}
+{{- end -}}
