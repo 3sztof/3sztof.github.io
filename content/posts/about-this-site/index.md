@@ -98,9 +98,56 @@ The Blowfish theme is managed as a Git submodule rather than copied directly int
 ## Built with AI Assistance
 
 Much of this site's configuration, customization, and content was developed with the help of [Opencode](https://github.com/opencode-ai/opencode) running Claude models on AWS Bedrock. The AI assisted with theme customization, layout modifications, SVG color adjustments, Hugo template overrides, and content drafting.
+
 ## Following This Site
 
 There are two ways to stay up to date with new posts:
 
 - **RSS feed** - available at [`/index.xml`](/index.xml) and linked in the footer. Works with any feed reader.
-- **Email subscription** - a subscription form powered by [Buttondown](https://buttondown.com/) is available in the footer of every page. Enter your email to receive new posts directly in your inbox.
+- **Email** - the form in the footer sends one email per new post. See [Privacy](/privacy/) for what is stored.
+
+## Advanced Setup
+
+Everything above runs on a free `username.github.io` site. This section covers the extras on top: a custom domain, privacy-friendly analytics, view and like counters, and the email newsletter. All of it fits in free plans.
+
+### Custom domain on Cloudflare
+
+The domain `3sztof.dev` is registered and hosted on Cloudflare (DNS only), and GitHub Pages still serves the site:
+
+1. Add `static/CNAME` containing the domain and set `baseURL` in the Hugo config.
+2. On Cloudflare, add the four GitHub Pages `A` records (`185.199.108-111.153`) and `AAAA` records for the apex, plus a `www` CNAME to `username.github.io`. Leave them **DNS only** (grey cloud) so GitHub can issue the certificate.
+3. In the repository's **Settings → Pages**, set the custom domain and enable **Enforce HTTPS** once the certificate is ready.
+
+GitHub then redirects `username.github.io/any/path` to the same path on the new domain.
+
+### Analytics
+
+[Cloudflare Web Analytics](https://developers.cloudflare.com/web-analytics/) replaces Google Analytics. It sets no cookies and needs no consent banner. Because the site isn't proxied through Cloudflare, the beacon script is added by hand in `layouts/partials/extend-head.html`, with the site token from the Web Analytics dashboard in `params.toml`.
+
+[Google Search Console](https://search.google.com/search-console) is verified with a DNS `TXT` record and has the sitemap submitted. It's independent of the analytics choice.
+
+### Views, likes and the newsletter
+
+A small Cloudflare Worker in [`workers/blog-api`](https://github.com/3sztof/3sztof.github.io/tree/main/workers/blog-api) runs on `api.3sztof.dev`:
+
+- **Counters**: Blowfish's view and like counters normally use Firebase. `assets/js/counters.js` keeps the theme's markup and calls the Worker instead, which stores one number per page in a [D1](https://developers.cloudflare.com/d1/) database restricted to the EU.
+- **Signup**: the footer form posts to the Worker, protected by [Turnstile](https://developers.cloudflare.com/turnstile/). The Worker stores the address in D1 and emails a signed confirmation link (double opt-in).
+- **Sending**: after each deploy, the `Newsletter` GitHub Actions workflow calls the Worker, which reads the RSS feed and emails subscribers about new posts through [Resend](https://resend.com/). A daily cron catches anything missed and resumes sends that hit the free plan's 100-emails-a-day limit.
+- **Unsubscribing**: every email has a signed unsubscribe link and one-click `List-Unsubscribe` headers. Unsubscribing deletes the address.
+
+Emails are sent from `news@blog.3sztof.dev`. [Cloudflare Email Routing](https://developers.cloudflare.com/email-routing/) forwards replies to that address to a personal inbox, and `blog.3sztof.dev` itself redirects to the main site.
+
+### Rebuilding it
+
+```bash
+cd workers/blog-api
+wrangler d1 create blog-api --jurisdiction=eu      # put the id in wrangler.toml
+wrangler d1 migrations apply blog-api --remote
+wrangler secret put RESEND_API_KEY                 # Resend API key
+wrangler secret put TURNSTILE_SECRET               # from the Turnstile widget
+wrangler secret put TOKEN_SECRET                   # any long random string
+wrangler secret put NEWSLETTER_SECRET              # same value as the GitHub secret
+wrangler deploy
+```
+
+Then add the sending domain in Resend (it lists the `DKIM`, `SPF` and `MX` records to create on Cloudflare), enable Email Routing for the subdomain, and set `NEWSLETTER_SECRET` as a GitHub Actions secret. `node scripts/preview.mjs` renders the email templates locally.
