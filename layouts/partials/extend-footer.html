@@ -1,5 +1,7 @@
+{{/* Footer row: subscribe on the left; licence, credits and shortcuts on the right (stacks on narrow screens) */}}
+<div class="footer-row">
 {{/* Subscribe row: email (blog-api Worker + Turnstile) + RSS */}}
-<div class="mt-6">
+<div class="footer-subscribe">
   <p class="text-xs font-medium uppercase tracking-wide text-neutral-500 dark:text-neutral-400 mb-3">
     Stay updated
   </p>
@@ -36,10 +38,10 @@
 
 
 {{/* CC BY-NC 4.0 license notice */}}
-<div class="mt-4">
+<div class="footer-meta">
   <p class="text-xs text-neutral-500 dark:text-neutral-400">
     <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener noreferrer license"
-      class="inline-flex items-center gap-1.5 hover:text-neutral-700 dark:hover:text-neutral-300 transition-colors">
+      class="footer-link inline-flex items-center gap-1.5">
       {{/* CC circle */}}
       <svg xmlns="http://www.w3.org/2000/svg" width="1.1em" height="1.1em" viewBox="5.5 -3.5 64 64"
         class="inline shrink-0 align-middle" aria-hidden="true">
@@ -63,6 +65,10 @@
       </svg>
       <span>CC BY-NC 4.0 &copy; {{ now.Format "2006" }} Krzysztof Wilczynski</span>
     </a>
-    · <a href="{{ "terms/" | relURL }}#image-credits" class="underline">Image credits</a>
   </p>
+  <p class="text-xs text-neutral-500 dark:text-neutral-400">
+    <a href="{{ "terms/" | relURL }}#image-credits" class="footer-link">Image credits</a>
+  </p>
+  {{ partial "keyboard.html" . }}
+</div>
 </div>

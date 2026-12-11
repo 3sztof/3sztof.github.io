@@ -1,0 +1,51 @@
+{{/* Keyboard navigation: Cmd/Ctrl+K command menu, Alt/Option+number menu jumps, "?" shortcut list. Logic in assets/js/keyboard.js. */}}
+{{- $jumps := slice ("/" | relURL) -}}
+{{- $pages := slice (dict "title" "Home" "url" ("/" | relURL)) -}}
+{{- range site.Menus.main -}}
+  {{- if .URL -}}
+    {{- $jumps = $jumps | append .URL -}}
+    {{- $pages = $pages | append (dict "title" .Name "url" .URL) -}}
+  {{- end -}}
+  {{- range .Children -}}
+    {{- $pages = $pages | append (dict "title" .Name "url" .URL) -}}
+  {{- end -}}
+{{- end -}}
+{{- range site.Menus.footer -}}
+  {{- if not (in $pages (dict "title" .Name "url" .URL)) -}}
+    {{- $pages = $pages | append (dict "title" .Name "url" .URL) -}}
+  {{- end -}}
+{{- end -}}
+{{- $jumps = first 9 $jumps -}}
+
+<button type="button" id="kb-help-button" class="kb-only inline-flex items-center gap-1.5 text-xs text-neutral-500 dark:text-neutral-400 hover:text-primary-600 dark:hover:text-primary-400 transition-colors">
+  <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/></svg>
+  <span>Keyboard shortcuts</span> <kbd class="kb-key">?</kbd>
+</button>
+
+<dialog id="kb-palette" class="kb-dialog" aria-label="Command menu">
+  <input id="kb-input" type="text" role="combobox" aria-expanded="true" aria-controls="kb-list" aria-autocomplete="list"
+    autocomplete="off" spellcheck="false" placeholder="Go to a page, post or action…" />
+  <ul id="kb-list" role="listbox" aria-label="Results"></ul>
+  <p class="kb-hint"><kbd class="kb-key">↑</kbd><kbd class="kb-key">↓</kbd> move · <kbd class="kb-key">Enter</kbd> open · <kbd class="kb-key">Esc</kbd> close · <kbd class="kb-key">?</kbd> all shortcuts</p>
+</dialog>
+
+<dialog id="kb-help" class="kb-dialog" aria-labelledby="kb-help-title">
+  <h2 id="kb-help-title">Keyboard shortcuts</h2>
+  <table>
+    <tbody>
+      <tr><td><kbd class="kb-key" data-mod>Ctrl</kbd> <kbd class="kb-key">K</kbd></td><td>Open the command menu: pages, posts and actions</td></tr>
+      <tr><td><kbd class="kb-key">/</kbd></td><td>Search the full text of all posts</td></tr>
+      {{- with $jumps }}
+      <tr><td><kbd class="kb-key" data-alt>Alt</kbd> <kbd class="kb-key">1</kbd>–<kbd class="kb-key">{{ len . }}</kbd></td><td>Jump to the home page (1) or a top menu item. Hold <kbd class="kb-key" data-alt>Alt</kbd> to see the numbers.</td></tr>
+      <tr><td><kbd class="kb-key" data-alt>Alt</kbd> <kbd class="kb-key">~</kbd></td><td>Home page</td></tr>
+      {{- end }}
+      <tr><td><kbd class="kb-key">?</kbd></td><td>Show this list</td></tr>
+      <tr><td><kbd class="kb-key">Esc</kbd></td><td>Close a menu or popup</td></tr>
+    </tbody>
+  </table>
+  <button type="button" data-close class="kb-close">Close</button>
+</dialog>
+
+<script id="kb-config" type="application/json">{{ dict "jumps" $jumps "pages" $pages "index" ("index.json" | relURL) | jsonify | safeJS }}</script>
+{{ $js := resources.Get "js/keyboard.js" | resources.Minify | resources.Fingerprint "sha512" }}
+<script defer src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>
