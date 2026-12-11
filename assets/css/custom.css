@@ -8,3 +8,21 @@
 .dark .hero-name {
   color: #ffffff !important; /* White for dark mode */
 }
+
+/* Faint crimson glow behind the header in dark mode */
+html.dark body {
+  background-image: radial-gradient(1200px 600px at 50% -10%, rgba(var(--color-primary-500), 0.1), transparent 70%);
+  background-attachment: fixed;
+}
+
+/* Underline links in article text so they don't rely on colour alone */
+:is(.article-content p, .article-content li) a {
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  text-decoration-color: rgba(var(--color-primary-500), 0.45);
+}
+
+:is(.article-content p, .article-content li) a:hover {
+  text-decoration-color: currentColor;
+}
