@@ -1,7 +1,8 @@
 name = "blog-api"
 main = "src/index.js"
 compatibility_date = "2026-12-01"
-workers_dev = false
+# workers.dev URL: used by GitHub Actions, because the zone's Bot Fight Mode challenges data-center IPs on api.3sztof.dev.
+workers_dev = true
 
 routes = [{ pattern = "api.3sztof.dev", custom_domain = true }]
 

@@ -31,6 +31,7 @@ jobs:
         if: github.event_name == 'workflow_run'
         run: sleep 90
 
+      # workers.dev, not api.3sztof.dev: the zone's Bot Fight Mode challenges GitHub runner IPs.
       - name: Trigger the Worker
         env:
           NEWSLETTER_SECRET: ${{ secrets.NEWSLETTER_SECRET }}
@@ -39,7 +40,7 @@ jobs:
         run: |
           body=$(jq -nc --argjson dry "$DRY_RUN" --arg url "$POST_URL" \
             '{dryRun: $dry} + (if $url == "" then {} else {url: $url} end)')
-          curl --fail-with-body -sS -X POST https://api.3sztof.dev/newsletter/run \
+          curl --fail-with-body -sS -X POST https://blog-api.3sztof.workers.dev/newsletter/run \
             -H "Authorization: Bearer $NEWSLETTER_SECRET" \
             -H "Content-Type: application/json" \
             -d "$body"
