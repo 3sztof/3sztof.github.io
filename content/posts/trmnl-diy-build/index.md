@@ -2,7 +2,7 @@
 title: "Building a DIY TRMNL e-ink display: what worked and what didn't"
 date: 2026-08-27
 description: "A Seeed Studio XIAO ESP32 kit, a 3D printed case on the fridge, LaraPaper self-hosted on a Synology NAS, and a Raspberry Pi that couldn't keep up. An honest account."
-tags: ["trmnl", "e-ink", "diy", "hardware", "esp32", "larapaper", "raspberry-pi"]
+tags: ["trmnl", "e-ink", "diy", "hardware", "esp32", "larapaper", "raspberry-pi", "homelab", "self-hosting", "synology", "3d-printing"]
 categories: ["Posts"]
 draft: false
 featured: true

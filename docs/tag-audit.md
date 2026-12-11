@@ -40,3 +40,12 @@ Before normalization, 49 tagged entries (19 posts including the consulting draft
 - **Speaking:** Keep conference, workshop and subject terms; normalize spelling rather than flattening everything to `conference`. The clearest event split is `IT Days` (2025) vs `Warsaw IT Days` (2026): use `warsaw-it-days` for both. Keep `async` as a topic and `asyncio` as a library. Decide separately whether the AWS Summit workshop warrants an `ai-ml` archive or just the existing `ai` and `generative-ai` terms before retiring `/tags/ai/ml/`.
 - **Music:** Normalize presentation (`Guitar` → `guitar`, `Math Rock` → `math-rock`, `Live Music` → `live-music`). Keep the genre and instrument tags; they let readers enter the site by a different route.
 - **About:** Both entries already follow the lowercase convention. `about` is a useful shared term; `edit`, `contributions` and `pull-request` on Suggest Edits describe one task at different levels. Retain those only if these utility pages are intended as taxonomy destinations.
+
+## Follow-up, 2026-12-11
+
+New 3D printing posts introduced `3d-printing`, `openscad` and `klipper`. Changes:
+
+- `3d-printing` now joins Agent Deck (printed case), the TRMNL build (printed case), the Klipper tuning post and the agent-designed parts post. Agent Deck also gets `openscad`.
+- `homelab`, `self-hosting` and `synology` now join the TRMNL build (LaraPaper on the NAS), the Immich post and the Tailscale TIL. Immich also gets `networking` to sit next to Tailscale.
+- The OpenClaw EC2 post gets `iac`, since it is provisioned with Pulumi like the Pulumi vs CDK post.
+- The 2026 PyCon talk's `wrocław` tag was the only non-ASCII tag and the only one on that entry. It is dropped in favour of the shared `pycon`; `content/tags/pycon/_index.md` aliases `/tags/wroc%C5%82aw/`.

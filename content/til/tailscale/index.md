@@ -2,7 +2,7 @@
 title: "Tailscale turned my scattered machines into one flat network"
 date: 2026-10-13
 description: "A WireGuard-based mesh VPN that stitched my home lab, robots, and AWS boxes into a single private network - no port forwarding, no bastion hosts, no static IPs to remember."
-tags: ["networking", "vpn", "tailscale", "homelab", "wireguard", "tools"]
+tags: ["networking", "vpn", "tailscale", "homelab", "wireguard", "tools", "self-hosting"]
 categories: ["TIL"]
 draft: false
 ---
