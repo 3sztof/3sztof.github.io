@@ -65,4 +65,3 @@ Removing a subscriber by hand: `DELETE FROM subscribers WHERE email = '...'` and
 
 - Around 18 December 2026: delete the Firebase/GCP project `github-io-personal-page` (counters already moved to D1). Keep the Google Analytics property (479962383) for its history.
 - After a few weeks of clean sending: change `_dmarc.3sztof.dev` to `p=quarantine`.
-- Delete the unused `RESEND_API_KEY` GitHub Actions secret.
