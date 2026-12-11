@@ -9,9 +9,11 @@
   color: #ffffff !important; /* White for dark mode */
 }
 
-/* Faint crimson glow behind the header in dark mode */
+/* Crimson and amber glow behind the header in dark mode */
 html.dark body {
-  background-image: radial-gradient(1200px 600px at 50% -10%, rgba(var(--color-primary-500), 0.1), transparent 70%);
+  background-image:
+    radial-gradient(900px 500px at 15% -5%, rgba(var(--color-primary-500), 0.22), transparent 70%),
+    radial-gradient(900px 500px at 90% 0%, rgba(var(--color-secondary-500), 0.1), transparent 70%);
   background-attachment: fixed;
 }
 
