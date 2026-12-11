@@ -15,7 +15,7 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       
       <guid>https://3sztof.dev/posts/building-agent-deck/</guid>
-      <description></description>
+      <description>I built a desk display for coding agents with an AI pair. The hard parts were drawing rain on a Pico and knowing when an agent was actually done.</description>
       <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://3sztof.dev/posts/building-agent-deck/featured.png" />
     </item>
     
@@ -25,7 +25,7 @@
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
       
       <guid>https://3sztof.dev/posts/opencode-v2-migration/</guid>
-      <description></description>
+      <description>What changed in OpenCode 2, why it&#39;s worth the upgrade, which parts of my old plugin-heavy setup are now built in, and how I ported my own plugin to the new API.</description>
       <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://3sztof.dev/posts/opencode-v2-migration/featured.png" />
     </item>
     
@@ -35,7 +35,7 @@
       <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
       
       <guid>https://3sztof.dev/til/cmux/</guid>
-      <description></description>
+      <description>A native macOS terminal built on libghostty with vertical tabs, notification rings for AI agents, and - the part that sold me - session restore that resumes shells and agent sessions after a reboot, which is what I always wanted Zellij to do.</description>
       <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://3sztof.dev/til/cmux/featured.png" />
     </item>
     
@@ -45,7 +45,7 @@
       <pubDate>Wed, 07 Oct 2026 00:00:00 +0000</pubDate>
       
       <guid>https://3sztof.dev/posts/pi-coding-agent-sports-car/</guid>
-      <description></description>
+      <description>My coding agents turned into tanks: dozens of MCP servers, sub-agent crews, gigabytes of state. pi is the opposite - an engine, four wheels, and whatever you bolt on yourself.</description>
       <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://3sztof.dev/posts/pi-coding-agent-sports-car/featured.png" />
     </item>
     
@@ -55,7 +55,7 @@
       <pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
       
       <guid>https://3sztof.dev/posts/openclaw-on-graviton-ec2/</guid>
-      <description></description>
+      <description>A follow-up to my AgentCore TIL. Serverless OpenClaw loses most of what makes it interesting. I moved mine to a single Graviton EC2 instance, and now it extends itself, keeps long-term memory, and dreams.</description>
       <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://3sztof.dev/posts/openclaw-on-graviton-ec2/featured.png" />
     </item>
     
@@ -65,7 +65,7 @@
       <pubDate>Mon, 07 Sep 2026 00:00:00 +0000</pubDate>
       
       <guid>https://3sztof.dev/til/agents-md-that-keeps-agents-honest/</guid>
-      <description></description>
+      <description>A single global AGENTS.md - built on the failure modes Karpathy called out in his viral AI-coding rant - is what keeps my agent from making wrong assumptions, overcomplicating, and quietly wrecking things it didn&#39;t understand. Here&#39;s the whole file.</description>
       <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://3sztof.dev/til/agents-md-that-keeps-agents-honest/featured.png" />
     </item>
     
@@ -75,7 +75,7 @@
       <pubDate>Wed, 19 Aug 2026 00:00:00 +0000</pubDate>
       
       <guid>https://3sztof.dev/posts/llm-wiki-persistent-agent-memory/</guid>
-      <description></description>
+      <description>Instead of re-explaining your project to the AI on every session, teach it once and let every agent remember. The LLM Wiki pattern as a shared long-term memory that plugs into all of your coding agents.</description>
       <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://3sztof.dev/posts/llm-wiki-persistent-agent-memory/featured.png" />
     </item>
     
@@ -85,7 +85,7 @@
       <pubDate>Wed, 22 Jul 2026 00:00:00 +0000</pubDate>
       
       <guid>https://3sztof.dev/posts/openspec-agentic-dev/</guid>
-      <description></description>
+      <description>After building a non-trivial serverless product almost entirely with AI-assisted coding, the clearest lesson is: the AI is fast. The specification is the constraint.</description>
       <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://3sztof.dev/posts/openspec-agentic-dev/featured.png" />
     </item>
     
@@ -95,7 +95,7 @@
       <pubDate>Thu, 23 Apr 2026 00:00:00 +0000</pubDate>
       
       <guid>https://3sztof.dev/speaking/2026-warsaw-python-pizza/</guid>
-      <description></description>
+      <description>Presenting &#39;Beat the Pareto Principle: Let AI Handle the How, So You Can Focus on the Why&#39; at Warsaw Python Pizza.</description>
       <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://3sztof.dev/speaking/2026-warsaw-python-pizza/featured.png" />
     </item>
     
@@ -105,7 +105,7 @@
       <pubDate>Tue, 31 Mar 2026 00:00:00 +0000</pubDate>
       
       <guid>https://3sztof.dev/til/openclaw-on-bedrock-agentcore/</guid>
-      <description></description>
+      <description>AWS published a sample showing how to run the OpenClaw agentic coding tool on Bedrock AgentCore Runtime - per-user serverless containers with persistent workspace.</description>
       <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://3sztof.dev/til/openclaw-on-bedrock-agentcore/featured.png" />
     </item>
     
@@ -115,7 +115,7 @@
       <pubDate>Mon, 23 Feb 2026 00:00:00 +0000</pubDate>
       
       <guid>https://3sztof.dev/posts/raycast-litellm-bedrock/</guid>
-      <description></description>
+      <description>How to wire up Raycast AI to AWS Bedrock models using a local LiteLLM proxy as an OpenAI-compatible bridge, with auto-start setup for macOS, Linux, and Windows</description>
       <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://3sztof.dev/posts/raycast-litellm-bedrock/featured.png" />
     </item>
     
@@ -125,7 +125,7 @@
       <pubDate>Fri, 13 Feb 2026 00:00:00 +0000</pubDate>
       
       <guid>https://3sztof.dev/posts/opencode-aws-bedrock-setup/</guid>
-      <description></description>
+      <description>A practical guide to configuring Opencode CLI with AWS Bedrock models, oh-my-openagent for multi-agent orchestration, plugins, and skills for faster agentic development</description>
       <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://3sztof.dev/posts/opencode-aws-bedrock-setup/featured.png" />
     </item>
     
@@ -135,7 +135,7 @@
       <pubDate>Thu, 12 Feb 2026 00:00:00 +0000</pubDate>
       
       <guid>https://3sztof.dev/posts/obsidian-smart-connections-mcp/</guid>
-      <description></description>
+      <description>Three tiers of AI-powered Obsidian: the Smart Connections plugin alone covers most users. The CLI and MCP integrations go further - but only if you actually need them.</description>
       <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://3sztof.dev/posts/obsidian-smart-connections-mcp/featured.png" />
     </item>
     
@@ -145,7 +145,7 @@
       <pubDate>Wed, 09 Apr 2025 00:00:00 +0000</pubDate>
       
       <guid>https://3sztof.dev/speaking/2025-aws-summit-poland/</guid>
-      <description></description>
+      <description>Co-hosting a workshop on reducing hallucinations in AI models at AWS Summit Poland 2025</description>
       <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://3sztof.dev/speaking/2025-aws-summit-poland/featured.png" />
     </item>
     
@@ -155,7 +155,7 @@
       <pubDate>Wed, 26 Feb 2025 00:00:00 +0000</pubDate>
       
       <guid>https://3sztof.dev/posts/using-claude-code-with-bedrock/</guid>
-      <description></description>
+      <description>A guide to setting up and using Claude Code CLI with Amazon Bedrock backend</description>
       <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://3sztof.dev/posts/using-claude-code-with-bedrock/featured.png" />
     </item>
     

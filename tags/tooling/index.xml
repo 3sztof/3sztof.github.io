@@ -15,7 +15,7 @@
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
       
       <guid>https://3sztof.dev/posts/opencode-v2-migration/</guid>
-      <description></description>
+      <description>What changed in OpenCode 2, why it&#39;s worth the upgrade, which parts of my old plugin-heavy setup are now built in, and how I ported my own plugin to the new API.</description>
       <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://3sztof.dev/posts/opencode-v2-migration/featured.png" />
     </item>
     
@@ -25,7 +25,7 @@
       <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
       
       <guid>https://3sztof.dev/posts/shell-baseline/</guid>
-      <description></description>
+      <description>zoxide, starship, bat, ripgrep, fd, fzf, yazi, and tldr - the handful of CLI upgrades I bootstrap onto every new box, with Atuin on top. Small tools, picked deliberately.</description>
       <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://3sztof.dev/posts/shell-baseline/featured.png" />
     </item>
     
@@ -35,7 +35,7 @@
       <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
       
       <guid>https://3sztof.dev/til/cmux/</guid>
-      <description></description>
+      <description>A native macOS terminal built on libghostty with vertical tabs, notification rings for AI agents, and - the part that sold me - session restore that resumes shells and agent sessions after a reboot, which is what I always wanted Zellij to do.</description>
       <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://3sztof.dev/til/cmux/featured.png" />
     </item>
     
@@ -45,7 +45,7 @@
       <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
       
       <guid>https://3sztof.dev/til/tailscale/</guid>
-      <description></description>
+      <description>A WireGuard-based mesh VPN that stitched my home lab, robots, and AWS boxes into a single private network - no port forwarding, no bastion hosts, no static IPs to remember.</description>
       <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://3sztof.dev/til/tailscale/featured.png" />
     </item>
     
@@ -55,7 +55,7 @@
       <pubDate>Wed, 07 Oct 2026 00:00:00 +0000</pubDate>
       
       <guid>https://3sztof.dev/posts/pi-coding-agent-sports-car/</guid>
-      <description></description>
+      <description>My coding agents turned into tanks: dozens of MCP servers, sub-agent crews, gigabytes of state. pi is the opposite - an engine, four wheels, and whatever you bolt on yourself.</description>
       <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://3sztof.dev/posts/pi-coding-agent-sports-car/featured.png" />
     </item>
     
@@ -65,7 +65,7 @@
       <pubDate>Mon, 05 Oct 2026 00:00:00 +0000</pubDate>
       
       <guid>https://3sztof.dev/til/k9s/</guid>
-      <description></description>
+      <description>A long-overdue shout-out to k9s - the terminal UI that turns kubectl get/logs/exec/describe/context-juggling into a single keystroke-driven dashboard.</description>
       <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://3sztof.dev/til/k9s/featured.png" />
     </item>
     
@@ -75,7 +75,7 @@
       <pubDate>Mon, 07 Sep 2026 00:00:00 +0000</pubDate>
       
       <guid>https://3sztof.dev/til/agents-md-that-keeps-agents-honest/</guid>
-      <description></description>
+      <description>A single global AGENTS.md - built on the failure modes Karpathy called out in his viral AI-coding rant - is what keeps my agent from making wrong assumptions, overcomplicating, and quietly wrecking things it didn&#39;t understand. Here&#39;s the whole file.</description>
       <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://3sztof.dev/til/agents-md-that-keeps-agents-honest/featured.png" />
     </item>
     
@@ -85,7 +85,7 @@
       <pubDate>Wed, 19 Aug 2026 00:00:00 +0000</pubDate>
       
       <guid>https://3sztof.dev/posts/llm-wiki-persistent-agent-memory/</guid>
-      <description></description>
+      <description>Instead of re-explaining your project to the AI on every session, teach it once and let every agent remember. The LLM Wiki pattern as a shared long-term memory that plugs into all of your coding agents.</description>
       <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://3sztof.dev/posts/llm-wiki-persistent-agent-memory/featured.png" />
     </item>
     
@@ -95,7 +95,7 @@
       <pubDate>Tue, 14 Jul 2026 00:00:00 +0000</pubDate>
       
       <guid>https://3sztof.dev/til/ghostty-karabiner-zellij/</guid>
-      <description></description>
+      <description>Getting Ghostty, Karabiner-Elements, and Zellij to coexist without stepping on each other&#39;s keybindings took more work than expected. Here&#39;s my config and why it is the way it is - share yours.</description>
       <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://3sztof.dev/til/ghostty-karabiner-zellij/featured.png" />
     </item>
     
@@ -105,7 +105,7 @@
       <pubDate>Fri, 03 Jul 2026 00:00:00 +0000</pubDate>
       
       <guid>https://3sztof.dev/til/uv-python-monorepo/</guid>
-      <description></description>
+      <description>uv&#39;s workspace support turns a tangle of Poetry environments and per-Lambda pip installs into a single lockfile and a one-command install. Here&#39;s what the setup looks like in practice.</description>
       <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://3sztof.dev/til/uv-python-monorepo/featured.png" />
     </item>
     
@@ -115,7 +115,7 @@
       <pubDate>Wed, 24 Jun 2026 00:00:00 +0000</pubDate>
       
       <guid>https://3sztof.dev/til/zellij/</guid>
-      <description></description>
+      <description>A terminal multiplexer that auto-saves sessions, survives reboots, and doesn&#39;t require a PhD to configure - Zellij quietly became the most load-bearing part of my daily terminal workflow.</description>
       <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://3sztof.dev/til/zellij/featured.png" />
     </item>
     
@@ -125,7 +125,7 @@
       <pubDate>Mon, 30 Mar 2026 00:00:00 +0000</pubDate>
       
       <guid>https://3sztof.dev/til/atuin/</guid>
-      <description></description>
+      <description>Replaced my default shell history with Atuin - SQLite-backed, searchable, syncable across machines. Should have done this years ago.</description>
       <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://3sztof.dev/til/atuin/featured.png" />
     </item>
     
@@ -135,7 +135,7 @@
       <pubDate>Thu, 05 Dec 2024 00:00:00 +0000</pubDate>
       
       <guid>https://3sztof.dev/speaking/2024-python-summit/</guid>
-      <description></description>
+      <description>Presented &#39;Building Python CLIs in 2024 Does Not Have to Be Painful&#39; at Python Summit 2024, reaching ~600 online participants via VoD.</description>
       <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://3sztof.dev/speaking/2024-python-summit/featured.png" />
     </item>
     
