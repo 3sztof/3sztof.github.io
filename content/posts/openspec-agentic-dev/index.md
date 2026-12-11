@@ -5,7 +5,6 @@ description: "After building a non-trivial serverless product almost entirely wi
 tags: ["openspec", "agentic-development", "ai", "software-design", "productivity"]
 categories: ["Posts"]
 draft: false
-featured: true
 ---
 
 There is a recurring claim in the AI-assisted development space that the hard part is getting the model to write good code. In my experience building [Collide](/posts/virtual-coffee-the-story/) - a non-trivial serverless product that is, as of writing, 66 shipped OpenSpec specs, hundreds of pull requests (spec-only and implementation both), and roughly 75k lines of Python and TypeScript - that claim gets the problem backwards. The model writes good code. The constraint is knowing precisely what you want it to write.

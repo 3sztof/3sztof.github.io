@@ -5,6 +5,7 @@ description: "A 2022 bed-slinger, a Raspberry Pi from the drawer, Klipper, and a
 tags: ["3d-printing", "klipper", "hardware", "diy", "raspberry-pi", "ai", "agentic-development"]
 categories: ["Posts"]
 draft: false
+featured: true
 ---
 
 ## The numbers first
