@@ -1,5 +1,5 @@
 theme = "blowfish"
-baseURL = "https://3sztof.github.io/"
+baseURL = "https://3sztof.dev/"
 defaultContentLanguage = "en"
 enableRobotsTXT = true
 summaryLength = 0
