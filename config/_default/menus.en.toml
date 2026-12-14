@@ -4,11 +4,14 @@ url = "/all/"
 identifier = "9ZEIG7GoKx"
 weight = 2
 
+# "More" dropdown: Hugo creates it from `parent`. With only Tags in it, Tags is a top-level item for now.
+# To bring the dropdown back, restore `parent = "More"` below and put a `[[main]] name = "More"` entry
+# (e.g. weight = 6) here if you want to control its position.
 [[main]]
 name = "Tags"
-parent = "More"
+# parent = "More"
 pageRef = "tags"
-weight = 1
+weight = 6
 
 [[main]]
 name = "Speaking"

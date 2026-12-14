@@ -20,17 +20,37 @@
 
   const closeDialog = () => dialog.open && dialog.close();
 
+  // Busy state: the spam check and the request take a few seconds, so show that something is happening.
+  const submit = form.querySelector('button[type="submit"]');
+  const label = submit.querySelector("[data-label]");
+  const idle = label.textContent;
+  const status = document.getElementById("subscribe-status");
+  const busy = (on, message = "") => {
+    submit.disabled = on;
+    submit.setAttribute("aria-busy", String(on));
+    label.textContent = on ? "Sending…" : idle;
+    status.textContent = on ? message : "";
+  };
+  // Coming back with the Back button can restore the page in its busy state.
+  window.addEventListener("pageshow", () => busy(false));
+
   dialog.querySelector("[data-close]").addEventListener("click", () => {
     closeDialog();
+    busy(false);
     if (widget !== null) window.turnstile.reset(widget);
   });
 
   form.addEventListener("submit", async (e) => {
-    if (form.dataset.verified) return;
+    if (form.dataset.verified) {
+      busy(true, "Sending your confirmation email…");
+      return;
+    }
+    busy(true, "Running a quick spam check. This can take a few seconds…");
     e.preventDefault();
     try {
       await loadTurnstile();
     } catch {
+      busy(false);
       alert("The spam check couldn't load. Please try again, or subscribe via RSS.");
       return;
     }
@@ -47,6 +67,7 @@
         },
         "error-callback": () => {
           closeDialog();
+          busy(false);
           alert("The spam check failed. Please try again.");
         },
         "expired-callback": () => delete form.dataset.verified,

@@ -4,28 +4,25 @@
 <div id="newsletter-signup" class="footer-subscribe">
   <p class="footer-subscribe-title">Get new posts in your inbox</p>
   <p class="mb-3 text-sm text-neutral-600 dark:text-neutral-300">One short email when something new goes up. Or follow the RSS feed.</p>
-  <div class="flex flex-wrap items-center gap-3">
-    {{/* Email subscription form. Turnstile loads on submit and only shows (in a dialog) if it needs the visitor to click. */}}
-    <form id="subscribe-form" action="{{ site.Params.blogApi.url }}/subscribe" method="post" data-sitekey="{{ site.Params.blogApi.turnstileSitekey }}" class="flex flex-wrap items-center gap-2 shrink-0">
-      <input type="email" name="email" placeholder="you@example.com" required autocomplete="email" aria-label="Email address"
-        class="w-48 px-3 py-1.5 text-sm rounded-md border border-neutral-300 dark:border-neutral-600 bg-white dark:bg-neutral-800 text-neutral-900 dark:text-neutral-100 placeholder-neutral-400 dark:placeholder-neutral-500 focus:outline-none focus:ring-1 focus:ring-primary-500 focus:border-primary-500" />
-      <button type="submit" title="Subscribe by email"
-        class="shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 text-sm font-medium rounded-md border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-400 hover:text-primary-600 dark:hover:text-primary-400 hover:border-primary-500 dark:hover:border-primary-500 transition-colors">
-        Email
-      </button>
-      <dialog id="subscribe-check" aria-labelledby="subscribe-check-title">
-        <p id="subscribe-check-title" class="mb-4 text-sm font-medium">One quick check before we send the confirmation email</p>
-        <div id="subscribe-turnstile"></div>
-        <button type="button" data-close class="mt-4 text-xs underline text-neutral-500 dark:text-neutral-400">Cancel</button>
-      </dialog>
-    </form>
-    {{/* Divider */}}
-    <span class="text-neutral-300 dark:text-neutral-600 select-none" aria-hidden="true">or</span>
-    {{/* RSS link */}}
-    <a href="/index.xml" title="Subscribe via RSS"
-      class="inline-flex items-center gap-1.5 px-3 py-1.5 text-sm font-medium rounded-md border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-400 hover:text-primary-600 dark:hover:text-primary-400 hover:border-primary-500 dark:hover:border-primary-500 transition-colors">
+  {{/* Email subscription form. Turnstile loads on submit and only shows (in a dialog) if it needs the visitor to click. */}}
+  <form id="subscribe-form" action="{{ site.Params.blogApi.url }}/subscribe" method="post" data-sitekey="{{ site.Params.blogApi.turnstileSitekey }}" class="signup-row">
+    <input type="email" name="email" placeholder="you@example.com" required autocomplete="email" aria-label="Email address" class="signup-input" />
+    <button type="submit" class="signup-btn signup-btn-primary" title="Subscribe by email">
+      {{ partial "icon.html" "envelope" }}
+      <span data-label>Subscribe</span>
+    </button>
+    <dialog id="subscribe-check" aria-labelledby="subscribe-check-title">
+      <p id="subscribe-check-title" class="mb-4 text-sm font-medium">One quick check before we send the confirmation email</p>
+      <div id="subscribe-turnstile"></div>
+      <button type="button" data-close class="mt-4 text-xs underline text-neutral-500 dark:text-neutral-400">Cancel</button>
+    </dialog>
+  </form>
+  <p id="subscribe-status" class="signup-status" role="status" aria-live="polite"></p>
+  {{/* RSS: same height and left edge as the form row, on its own line */}}
+  <div class="signup-row signup-row-rss">
+    <a href="/index.xml" class="signup-btn signup-btn-secondary" title="Subscribe via RSS">
       {{ partial "icon.html" "rss" }}
-      RSS
+      <span>RSS feed</span>
     </a>
   </div>
   <p class="mt-2 text-xs text-neutral-500 dark:text-neutral-400">
