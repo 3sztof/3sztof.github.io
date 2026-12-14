@@ -1,5 +1,5 @@
 ---
-title: "Mentor: Hack Yeah 2019"
+title: "HackYeah 2019: Bosch Rexroth Open Core Engineering challenge (Mentor)"
 date: 2019-09-14
 description: "Mentoring participants of the Bosch Rexroth Open Core Engineering challenge."
 tags: ["bosch", "hackathon", "mentoring", "rexroth"]

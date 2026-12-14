@@ -1,5 +1,5 @@
 ---
-title: "Speaker: PyCon Wroclaw 2025"
+title: "PyCon Wrocław 2025: Async Python: Concurrency Without the Headaches (Speaker)"
 date: 2025-11-15
 description: "Co-presenting 'Async Python: Concurrency Without the Headaches' at PyCon Wroclaw 2025"
 tags: ["python", "async", "asyncio", "concurrency", "conference", "pycon"]

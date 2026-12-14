@@ -1,5 +1,5 @@
 ---
-title: "Speaker: Warsaw IT Days 2025"
+title: "Warsaw IT Days 2025: Async Python: Concurrency Without the Headaches (Speaker)"
 date: 2025-04-05
 description: "Speaking about asynchronous programming in Python at Poland's largest IT and Data Science community event, gathering over 10,000 participants."
 tags: ["python", "async", "programming", "conference", "warsaw", "warsaw-it-days"]

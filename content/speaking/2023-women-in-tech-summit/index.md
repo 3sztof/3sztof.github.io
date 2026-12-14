@@ -1,5 +1,5 @@
 ---
-title: "Workshop Organizer: Women in Tech Summit 2023"
+title: "Women in Tech Summit 2023: Learn Python on AWS (Workshop Organizer)"
 date: 2023-06-14
 description: "Women in Tech Summit 2023 - public speaking / workshop engagement"
 tags: ["aws", "cloud", "women-in-tech", "workshop", "programming", "python"]

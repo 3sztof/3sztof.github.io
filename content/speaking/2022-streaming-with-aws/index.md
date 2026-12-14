@@ -1,5 +1,5 @@
 ---
-title: "Twitch Stream Speaker: 'Czwartkowy Cloud-Tech z AWS Polska' [PL]"
+title: "Czwartkowy Cloud-Tech z AWS Polska: AWS CDK: Mniej Kodu, Lepsza Infrastruktura (Twitch Stream Speaker) [PL]"
 date: 2022-03-03
 description: "Czwartkowy CloudTech AWS stream on Twitch & YouTube - public speaking engagement"
 tags: ["aws", "cloud", "infrastructure", "devops", "iac", "cdk"]

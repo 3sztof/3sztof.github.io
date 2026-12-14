@@ -1,5 +1,5 @@
 ---
-title: "AWS Hack-Mentor: Tech to the Rescue Air Quality Hackathon"
+title: "Tech to the Rescue Air Quality Hackathon 2023: AWS guidance for nonprofit air quality teams (Hack-Mentor)"
 date: 2023-12-06
 description: "Mentoring participants as an AWS expert in an online pro-bono hackathon focused on air quality solutions."
 tags: ["aws", "hackathon", "mentoring", "air-quality", "tech-for-good"]

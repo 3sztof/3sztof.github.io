@@ -1,5 +1,5 @@
 ---
-title: "Speaker: CodeEurope 2022"
+title: "CodeEurope 2022: SecOps on AWS: Large Scale Cloud Threat Prevention, Detection and Auto-Remediation (Speaker)"
 date: 2022-06-09
 description: "CodeEurope 2022 public speaking engagement"
 tags: ["aws", "cloud", "security", "secops", "devops", "auto-remediation"]

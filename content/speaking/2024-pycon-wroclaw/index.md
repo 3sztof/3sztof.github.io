@@ -1,5 +1,5 @@
 ---
-title: "Speaker: PyCon Wrocław 2024"
+title: "PyCon Wrocław 2024: Building Python CLIs in 2024 does not have to be painful (feat. Typer and uv) (Speaker)"
 date: 2024-11-30
 description: "Co-presenting 'Building Python CLIs in 2024 does not have to be painful (feat. Typer and uv)' at the inaugural PyCon Wrocław"
 tags: ["python", "cli", "typer", "uv", "conference", "pycon"]

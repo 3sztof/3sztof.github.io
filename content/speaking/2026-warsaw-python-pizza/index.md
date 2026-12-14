@@ -1,5 +1,5 @@
 ---
-title: "Speaker: Warsaw Python Pizza 2026"
+title: "Warsaw Python Pizza 2026: Beat the Pareto Principle: Let AI Handle the How, So You Can Focus on the Why (Speaker)"
 date: 2026-04-23
 draft: false
 description: "Presenting 'Beat the Pareto Principle: Let AI Handle the How, So You Can Focus on the Why' at Warsaw Python Pizza."

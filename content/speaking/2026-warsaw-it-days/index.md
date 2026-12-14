@@ -1,5 +1,5 @@
 ---
-title: "Speaker: Warsaw IT Days 2026"
+title: "Warsaw IT Days 2026: Monads in Python: Math Hell or Pure Perfection? (Speaker)"
 date: 2026-03-20
 description: "Presenting 'Monads in Python: Math Hell or Pure Perfection?' at Warsaw IT Days 2026 alongside Mateusz Zaremba."
 tags: ["python", "monads", "functional-programming", "conference", "warsaw", "warsaw-it-days"]

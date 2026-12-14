@@ -1,5 +1,5 @@
 ---
-title: "Workshop: AWS Summit Poland 2025"
+title: "AWS Summit Poland 2025: Reducing Hallucinations in AI Models (Workshop Co-host)"
 date: 2025-04-09
 description: "Co-hosting a workshop on reducing hallucinations in AI models at AWS Summit Poland 2025"
 tags: ["aws", "aws-summit", "summit", "workshop", "generative-ai", "hallucinations", "ai"]

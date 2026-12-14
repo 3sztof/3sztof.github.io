@@ -1,5 +1,5 @@
 ---
-title: "Workshop Co-host: AWS HouseWarming Warsaw 2026"
+title: "AWS HouseWarming Warsaw 2026: Hands-on AWS workshop (Workshop Co-host)"
 date: 2026-05-05
 draft: false
 description: "Co-hosting a hands-on workshop at AWS HouseWarming Warsaw, the community workshop day before AWS Summit Warsaw 2026."

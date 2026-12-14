@@ -1,5 +1,5 @@
 ---
-title: "Speaker and Program Committee Member: PyCon Wrocław 2026"
+title: "PyCon Wrocław 2026: Would you accept this PEP? (Speaker and Program Committee Member)"
 date: 2026-11-18
 draft: false
 description: "Co-presenting 'Would you accept this PEP?' - an interactive talk on Python language design - at PyCon Wrocław 2026, while also serving on the Program Committee."
