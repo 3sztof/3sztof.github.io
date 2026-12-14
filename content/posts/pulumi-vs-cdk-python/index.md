@@ -15,7 +15,9 @@ The first thing worth saying: both Pulumi and CDK let you write real Python inst
 
 If you're choosing between Pulumi Python and Terraform HCL, Python wins on expressiveness without much debate. The CDK vs Pulumi comparison is more nuanced because both give you real programming languages - CDK in TypeScript or Python, Pulumi in whichever you prefer.
 
-## No CloudFormation layer
+## Where Pulumi differs from CDK
+
+### No CloudFormation layer
 
 The most practically significant difference between CDK and Pulumi is that Pulumi doesn't use CloudFormation. CDK synthesizes to a CloudFormation template and CloudFormation executes it. Pulumi calls AWS APIs directly.
 
@@ -23,7 +25,7 @@ CloudFormation is genuinely good infrastructure - it has rollback guarantees, ch
 
 Pulumi's direct API approach is faster and produces better error messages. The rollback story is weaker - Pulumi doesn't automatically roll back on failure the way CloudFormation does. You get a partial deployment and need to re-run or clean up manually. Whether that tradeoff is worth it depends on your deployment patterns.
 
-## The output/apply model - the thing that will catch you
+### The output/apply model - the thing that will catch you
 
 This is where I spent the most unexpected time when starting with Pulumi.
 
@@ -45,7 +47,7 @@ env_vars = pulumi.Output.all(bucket.arn, table.name).apply(
 
 Once you understand the model it's actually more explicit than CDK tokens - you always know which values are resolved and which are deferred. But it catches you repeatedly until it becomes muscle memory, because the failure mode is silent: your Lambda just gets a stringified Python object as its env var and behaves strangely at runtime.
 
-## Config and secrets
+### Config and secrets
 
 Pulumi has a first-class config system that's noticeably better than CDK's approach:
 
@@ -57,13 +59,13 @@ db_password = config.require_secret("db-password")  # Returns Output[str], never
 
 Secrets are encrypted at rest in the state file and never appear as plaintext in code, logs, or outputs. The CDK equivalent - SSM Parameter Store lookups or SecretsManager references - works but requires more boilerplate and behaves differently at synth time vs deploy time in ways that confuse people new to CDK.
 
-## State management
+### State management
 
 Pulumi's self-managed state backend (S3 bucket + passphrase) is just a JSON file. You can inspect it, understand it, and manipulate it when necessary. The state file tracks every resource Pulumi manages and its current configuration.
 
 This becomes relevant when things go wrong - and occasionally you will need to manipulate state directly. Which brings me to the worst experience I had with Pulumi.
 
-## The DynamoDB GSI problem
+### The DynamoDB GSI problem
 
 This deserves its own section because it cost me several hours and the solution was not obvious.
 
@@ -79,7 +81,7 @@ Two things compounded the pain, both worth knowing before you hit them:
 
 **There's a dedicated resource, but it's experimental.** Pulumi now offers [`aws.dynamodb.GlobalSecondaryIndex`](https://www.pulumi.com/registry/packages/aws/api-docs/dynamodb/globalsecondaryindex/) as a standalone resource for exactly this class of problem, and the `Table` docs point you to it when GSI drift bites. Two caveats: it's explicitly labelled **experimental** as of this writing, and you must **not** mix it with inline `globalSecondaryIndexes` on the same table - the docs warn that combining them causes perpetual diffs and overwritten indexes. Its schema also differs from the inline form (a `keySchemas` block rather than flat hash/range keys). I stayed on inline definitions with the one-at-a-time discipline; if I were starting over on a GSI-heavy table, the separate resource would be tempting despite the experimental label.
 
-## The Python idiom difference
+### The Python idiom difference
 
 CDK's Python bindings were designed after the TypeScript version and it shows. The `from_*` static constructors, the chained method calls for grants (`bucket.grant_read(lambda_fn)`), the props pattern with `**kwargs` - these are TypeScript idioms wearing Python clothes. They work, but they don't feel native.
 

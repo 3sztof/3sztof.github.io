@@ -16,7 +16,9 @@ So this is the slightly absurd story of how I dealt with that the only way I kno
 
 > **Quick disclaimer up front:** this is my personal passion project. It runs on AWS, and it has happily introduced people at places I've worked - but it is not an Amazon product, not an AWS product, not affiliated with or endorsed by anyone. It's a non-commercial thing I build in my own time because I enjoy it. It's also **not open-source** - it might be one day, at [github.com/3sztof/collide](https://github.com/3sztof/collide), but for now it's deliberately closed (more on why later; follow along on [my GitHub](https://github.com/3sztof) if you're curious). With that out of the way:
 
-## The Idea Came From a Physics Lab
+## The First Version
+
+### The Idea Came From a Physics Lab
 
 Back in 2018 I spent a summer at CERN as a summer student, and somewhere in there I came across a tool they had called LunchCollider.
 
@@ -26,7 +28,7 @@ The idea lodged itself somewhere in my head and refused to leave. *(If any curre
 
 What got me wasn't the technology. It was the realisation that the awkward thing - approaching a stranger - could be **outsourced to a system**. The algorithm makes the introduction. You just have to show up. For someone wired like me, that reframing was a small revelation. The friction I'd always treated as a personal failing was just a missing piece of software.
 
-## So I Built My Own
+### So I Built My Own
 
 The CERN tool was a brilliant idea wrapped in a very simple package. I wanted it for my own circle - so I did the obvious engineer thing and built my own version.
 
@@ -46,7 +48,7 @@ As it caught on, the manual Monday ritual stopped scaling - and "remember to run
 
 What started as a Monday chore quietly became infrastructure.
 
-## The Part I Didn't Expect
+### The Part I Didn't Expect
 
 Here's the thing nobody warns you about when you build something people like: it grows, and the *feedback* grows faster than the code.
 
@@ -56,7 +58,7 @@ None of those connections were rare luck. They were *manufactured on purpose*, e
 
 That feedback is the fuel. The constructive criticism, and especially the little "you won't believe who I got paired with this week" anecdotes, are the entire reason I cared about it then and care about it now. The tech is fun to build. The stories are why it's worth building.
 
-## And Then It Died
+### And Then It Died
 
 I'd love to tell you it ran happily ever after. It didn't.
 
@@ -70,7 +72,9 @@ So between the tech and the maintenance and those piling expectations, I had to 
 
 So I let it die on purpose. The OG Virtual Coffee had crossed the line from *joy* to *burden* - and a half-maintained thing that people depend on is worse than an honestly dead one. For the better part of **three years**, it stayed dead. The thing I was proudest of building became a thing I felt slightly guilty about not maintaining.
 
-## The "Find Out" Phase
+## Coming Back
+
+### The "Find Out" Phase
 
 What brought it back wasn't nostalgia. It was an experiment, and a faintly ridiculous one.
 
@@ -82,7 +86,7 @@ And here's the thing - **it could.** Not magically, and not on its own. But give
 
 So I tore down the ridiculous version and started again, properly this time.
 
-## The Homecoming (and the New Name)
+### The Homecoming (and the New Name)
 
 Restarting it properly meant fixing the thing that had always nagged me: the name.
 
@@ -92,7 +96,9 @@ So I went back to where the idea came from. CERN's tool was the Lunch**Collider*
 
 **Collide.**
 
-## What Collide Actually Is
+## Collide Today
+
+### What Collide Actually Is
 
 Same core loop, rebuilt from the ground up on a saner architecture than the FAFO version. People opt in, the system pairs them on a schedule, the matches land as real meetings, feedback flows back. That loop was never the problem - it worked from the very first manual Monday.
 
@@ -111,7 +117,7 @@ Everything *around* the loop is where the reinvention happened. Where LunchColli
 
 Here's the promised "more on why later": it's not open-source *yet*, and that's deliberate - not because it isn't ready (it's live in production), but because open-sourcing something that runs inside real organisations comes with grey-zone questions I'd rather answer carefully than trip over. If Virtual Coffee taught me anything, it's that the organisational and communication issues burn you, not the code. So it stays closed for now, on purpose.
 
-## The Real Problem Isn't the Algorithm
+### The Real Problem Isn't the Algorithm
 
 Here's the uncomfortable truth I had to make peace with: none of the clever engineering above is what makes or breaks Collide. I could show you the matching algorithm, walk you through the history-aware fairness logic, brag about the serverless bill - and it would all be beside the point.
 
@@ -134,7 +140,7 @@ So the real work of Collide isn't the code I'm proud of. It's the relentless, un
 
 The algorithm is the heart. But the UX is the reason anyone lets it near their calendar at all.
 
-## How I Actually Decide: Tenets
+### How I Actually Decide: Tenets
 
 So how *do* you decide, when every choice pleases someone and annoys someone else? The thing that saved me wasn't a clever framework - it was writing down what the project is *for*, in plain language, before touching a single trade-off.
 

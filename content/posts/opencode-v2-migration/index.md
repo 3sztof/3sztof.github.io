@@ -35,7 +35,7 @@ OpenCode 2 is a big release with three intentional breaking changes: a new plugi
 
 Two defaults are worth knowing before you upgrade. **Access outside the project directory is allowed by default** (V1 asked first). If you want the old behaviour, add `{ "action": "external_directory", "resource": "*", "effect": "ask" }` to `permissions`. And **todos are off by default**. Turn them back on with `"experimental": { "todo": true }`.
 
-## What's now built in
+### What's now built in
 
 Here's my old plugin list, set against what OpenCode 2 ships:
 
@@ -106,7 +106,7 @@ The plugin list in `opencode.json` is now short. V1's `plugin` key still works, 
 
 My local llm-wiki plugin isn't in that list at all, which I'll explain in the porting section.
 
-## The oh-my-openagent situation
+### The oh-my-openagent situation
 
 oh-my-openagent was the centrepiece of the Bedrock post, so it gets its own section. The short version: **on OpenCode 2 it loads, but it does nothing.**
 

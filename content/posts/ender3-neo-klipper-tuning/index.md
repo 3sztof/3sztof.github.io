@@ -27,7 +27,9 @@ Same 3DBenchy, same slicer (OrcaSlicer 2.5.3), same printer. The only change is 
 
 The Benchy times are OrcaSlicer's estimates for the two profiles. Since the switch, everything I've printed with Klipper has finished close to Orca's estimate: about 8% longer on average, 2-14% across 25 jobs. The difference also matches what I see. Models I printed on the stock firmware now come off the bed in well under half the time, and you can see it in how fast the printer moves.
 
-## The printer
+## Background
+
+### The printer
 
 <figure>
   <a href="https://www.creality.com/products/ender-3-v2-neo-3d-printer"><img src="images/ender-3-v2-neo-creality.jpg" alt="Creality Ender 3 V2 Neo 3D printer, product photo" width="800" height="800" loading="lazy" style="display: block; max-width: 420px; width: 100%; height: auto; margin-inline: auto;"></a>
@@ -40,13 +42,13 @@ Out of the box it's a normal, medium-quality, slow printer. It's nowhere near as
 
 Mine is a 2022 unit with the stock board, stock hotend and bowden extruder. The hardware I added cost about 90 PLN, roughly one spool of good filament: a Capricorn PTFE tube (about 30 PLN), a new brass nozzle, and a USB accelerometer (about 60 PLN) that I used once and put back in a drawer. The Raspberry Pi was already lying around, and all the software is free and open source.
 
-## Why bother
+### Why bother
 
 I love this printer. It printed fine on stock firmware, but big, long prints took forever. The Creality profile prints walls at 25 mm/s with 500 mm/s² acceleration, because it has to be safe on every machine that leaves the factory. Mine is one specific machine.
 
 I also had a Raspberry Pi 3B in a drawer and wanted to give it a job. Klipper runs on exactly that kind of board, so I tried to give the Ender a second life. Mostly, though, it was an excuse to go back to my roots as a robotics engineer: measure a machine, understand it, and tune it, instead of copying numbers from a forum.
 
-## Working with a coding agent, hands on the printer
+### Working with a coding agent, hands on the printer
 
 I did all of this with a coding agent. I could have done it without one, but it would have taken much longer, and I'm not sure I'd have finished.
 
@@ -62,19 +64,21 @@ The hands-on work took a few hours. A lot of that time I would otherwise have sp
 
 The agent made mistakes too, and I'll get to the worst one in step 6. Every move the printer made, I was standing next to it.
 
-## The setup
+### The setup
 
 - **Klipper** v0.14 runs the motion planning on the **Raspberry Pi 3B** next to the printer. The printer's own board just executes steps.
 - **[MainsailOS](https://docs-os.mainsail.xyz/)** on the Pi bundles Klipper, Moonraker and the Mainsail web interface: console, config editor, bed heightmap and print history.
 - **OrcaSlicer** on the Mac, with my own profiles for the printer, the filament and four print qualities (fast, standard, detailed, fine).
 
-## Step 1: is the extruder even pushing what it's told?
+## The calibration, step by step
+
+### Step 1: is the extruder even pushing what it's told?
 
 The first test needs no printing. Mark the filament 120 mm above the extruder, ask for 100 mm, and measure what's left. I got 28 mm instead of 20, so only 92 mm went in. My extruder had been under-extruding by 8% all along, which explains a lot of weak walls.
 
 New `rotation_distance` = 34.406 × 92 / 100 = 31.654. On the second run, exactly 20 mm was left.
 
-## Step 2: how fast can the hotend melt plastic?
+### Step 2: how fast can the hotend melt plastic?
 
 On a stock hotend, the motors don't limit speed. The limit is how much plastic the hotend can melt per second. So I extruded into the air at increasing rates, 10 seconds each, and listened for the extruder clicking.
 
@@ -82,7 +86,7 @@ On a stock hotend, the motors don't limit speed. The limit is how much plastic t
 
 It was clean up to 14 mm³/s and skipped at 16. My first instinct was to print at 11.5. That was a mistake: the next test print had visibly weaker layers. "Extrudes without skipping in the air" is not the same as "melts well enough to bond". I settled on **9 mm³/s**, about 65% of the limit. At 0.2 mm layers that's still around 100 mm/s.
 
-## Step 3: a level bed and a real Z offset
+### Step 3: a level bed and a real Z offset
 
 Klipper's `SCREWS_TILT_CALCULATE` probes above each bed screw and tells you how far to turn each knob, in minutes on a clock face. Three rounds took the corners from 0.52 mm out of level to 0.05 mm.
 
@@ -94,13 +98,13 @@ Lessons from the Z offset, learned the hard way:
 - **After changing the nozzle, start high and step down.** The new nozzle was 0.36 mm longer than the old one. The agent went straight to the old offset, and the nozzle touched the bed.
 - **Measure a fresh bed mesh before every print.** My magnetic sheet shifts between prints, so a saved mesh goes stale. I asked the agent whether the start G-code could do it, and now every print waits for the bed to heat, homes, probes 25 points and only then heats the nozzle. It adds about a minute and a half per print. I'd never have dug through the config docs for that on my own.
 
-## Step 4: pressure advance
+### Step 4: pressure advance
 
 On a bowden printer, the filament in the tube acts like a spring. It lags when the head accelerates and oozes when it stops, which shows up as bulging corners. Pressure advance compensates for that.
 
 My first attempt, a 50 mm tower covering PA 0 to 1.0, was unreadable: the change per millimetre was too small to see. OrcaSlicer's **PA pattern** worked much better. It prints a row of chevrons side by side, each at a different value. With my old tube the corners got sharp at 0.36-0.38, and I set 0.40.
 
-## Step 5: the hardware bit, a Capricorn tube and a new nozzle
+### Step 5: the hardware bit, a Capricorn tube and a new nozzle
 
 The PTFE tube is a weak spot on a bowden printer. The stock tube is loose around the filament, and its end at the nozzle softens and deforms over time. A Capricorn tube has a tighter inner diameter and handles heat better. I replaced the tube and the nozzle together.
 
@@ -113,7 +117,7 @@ It wasn't smooth. Here's what went wrong, so you don't repeat it:
 
 After the swap I re-ran the PA pattern with the new tube and a new spool and got **0.46**.
 
-## Step 6: input shaping with a USB accelerometer
+### Step 6: input shaping with a USB accelerometer
 
 Most of the speed came from this step. Without input shaping, raising the acceleration on a bed-slinger quickly gives you ghosting: ripples next to every corner. With it, Klipper shapes each move to cancel the frame's resonance.
 
@@ -133,7 +137,7 @@ Before each test, Klipper measures how noisy the sensor is while nothing moves. 
 
 This is where the agent made its worst mistake. With the sensor clamped on the nozzle, it homed the printer. The clamp hangs lower than the BLTouch probe, so homing Z would have pushed it into the bed. I hit emergency stop just in time. Now the rule is in the agent's instructions: home first, move to the test height, then clamp the sensor on. Being next to the machine isn't optional.
 
-## Step 7: retraction, and when the test lies
+### Step 7: retraction, and when the test lies
 
 My retraction tower showed fine strings at every retraction length. If length were the problem, the strings would stop at some height, and they didn't. The real cause was that the new spool had never been dried, while every earlier test used a dry one. I shortened retraction from 4 to 3 mm anyway, turned off z-hop and dropped the temperature by 5 °C, but the real fix is the dryer.
 

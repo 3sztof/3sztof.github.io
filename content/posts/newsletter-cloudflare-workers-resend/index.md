@@ -23,7 +23,9 @@ I wanted three things:
 - **No tracking I can't explain** on a privacy page in a few sentences.
 - **Emails that look like the blog,** because for subscribers, the email is often the first version of a post they see.
 
-## The new setup
+## How it works
+
+### The new setup
 
 | Before | After |
 | --- | --- |
@@ -35,7 +37,7 @@ I wanted three things:
 
 The site itself didn't move. GitHub Pages still builds and serves it. Cloudflare only answers DNS for the main domain, with the records left "DNS only" so GitHub can renew its certificate. The Worker runs on its own subdomain, `api.3sztof.dev`.
 
-## One Worker, four jobs
+### One Worker, four jobs
 
 The Worker is a single JavaScript file plus an email template file. It does four things:
 
@@ -46,7 +48,7 @@ The Worker is a single JavaScript file plus an email template file. It does four
 
 The confirm and unsubscribe links are signed with an HMAC instead of stored tokens, so the database holds nothing but the email address and two timestamps. Resend's open and click tracking is off. The [privacy page](/privacy/) fits on one screen.
 
-## The emails
+### The emails
 
 This is the part I'm happiest with. The new-post email uses the post's own thumbnail, title and description, with the site's crimson as the accent colour:
 
@@ -60,7 +62,9 @@ The confirmation email follows the same design:
 
 Because the description in each post's front matter becomes the teaser in the email, a weak description is now visible to subscribers. That's a useful push to write better ones.
 
-## Doing it from the terminal
+## The migration
+
+### Doing it from the terminal
 
 I didn't click through four dashboards. I described what I wanted to a coding agent, and it worked through the CLIs while I watched, approved and answered questions:
 
@@ -75,7 +79,7 @@ That's what made the agent useful here. Each step is small and well documented, 
 
 It wasn't hands-off. I made the decisions: which provider, EU storage, no tracking, what the emails should say. I also logged in to every service myself and approved anything destructive.
 
-## Traps I hit
+### Traps I hit
 
 Most of the migration went to plan. These didn't:
 
@@ -85,7 +89,7 @@ Most of the migration went to plan. These didn't:
 - **Some choices are permanent.** D1's EU jurisdiction can only be set when the database is created. Getting that wrong would have meant recreating the database and importing everything again.
 - **Short-lived tokens.** The `cf` CLI's login expires after about an hour, which matters when a migration takes a day.
 
-## Moving the subscribers
+### Moving the subscribers
 
 The last step was moving the follow.it subscribers. After the export, the Worker sent them a one-time "the newsletter has moved" email. It explains the change, says the blog is now at `3sztof.dev`, and has the same one-click unsubscribe as every other email. They didn't need to sign up again.
 
