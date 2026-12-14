@@ -56,4 +56,23 @@
     }
     window.turnstile.execute(widget);
   });
+
+  // Header "Subscribe" button: show the footer signup box in a modal, then put it back on close.
+  // Moving the box (instead of copying it) keeps one form, one Turnstile widget and unique ids.
+  const signup = document.getElementById("newsletter-signup");
+  const modal = document.getElementById("subscribe-modal");
+  const spot = document.createComment("subscribe box");
+  modal.querySelector("[data-close]").addEventListener("click", () => modal.close());
+  modal.addEventListener("click", (e) => e.target === modal && modal.close());
+  modal.addEventListener("close", () => spot.parentNode && spot.replaceWith(signup));
+  document.querySelectorAll("[data-subscribe-jump]").forEach((link) =>
+    link.addEventListener("click", (e) => {
+      e.preventDefault();
+      if (modal.open) return;
+      signup.replaceWith(spot);
+      modal.append(signup);
+      modal.showModal();
+      form.querySelector('input[type="email"]').focus();
+    }),
+  );
 })();

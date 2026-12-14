@@ -33,11 +33,7 @@
     { title: "Toggle dark mode", run: click("appearance-switcher") },
     {
       title: "Subscribe by email",
-      run: () => {
-        const email = document.querySelector('#subscribe-form input[type="email"]');
-        email?.scrollIntoView({ behavior: "smooth", block: "center" });
-        email?.focus({ preventScroll: true });
-      },
+      run: () => document.querySelector("[data-subscribe-jump]")?.click(),
     },
     { title: "RSS feed", run: () => go(new URL("index.xml", document.baseURI || location.origin).href) },
     { title: "Copy link to this page", run: () => navigator.clipboard?.writeText(location.href) },

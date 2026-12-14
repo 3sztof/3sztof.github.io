@@ -1,10 +1,9 @@
 {{/* Footer row: subscribe on the left; licence, credits and shortcuts on the right (stacks on narrow screens) */}}
 <div class="footer-row">
 {{/* Subscribe row: email (blog-api Worker + Turnstile) + RSS */}}
-<div class="footer-subscribe">
-  <p class="text-xs font-medium uppercase tracking-wide text-neutral-500 dark:text-neutral-400 mb-3">
-    Stay updated
-  </p>
+<div id="newsletter-signup" class="footer-subscribe">
+  <p class="footer-subscribe-title">Get new posts in your inbox</p>
+  <p class="mb-3 text-sm text-neutral-600 dark:text-neutral-300">One short email when something new goes up. Or follow the RSS feed.</p>
   <div class="flex flex-wrap items-center gap-3">
     {{/* Email subscription form. Turnstile loads on submit and only shows (in a dialog) if it needs the visitor to click. */}}
     <form id="subscribe-form" action="{{ site.Params.blogApi.url }}/subscribe" method="post" data-sitekey="{{ site.Params.blogApi.turnstileSitekey }}" class="flex flex-wrap items-center gap-2 shrink-0">
@@ -35,6 +34,10 @@
   {{ $js := resources.Get "js/subscribe.js" | resources.Minify | resources.Fingerprint "sha512" }}
   <script defer src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>
 </div>
+{{/* Header "Subscribe" button opens this; subscribe.js moves the signup box above into it while open */}}
+<dialog id="subscribe-modal" aria-label="Subscribe">
+  <button type="button" data-close class="subscribe-modal-close" aria-label="Close">{{ partial "icon.html" "xmark" }}</button>
+</dialog>
 
 
 {{/* CC BY-NC 4.0 license notice */}}
